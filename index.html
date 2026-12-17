@@ -1,360 +1,926 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Practical technology solutions, web design, digital services, and strategic consulting for businesses and organizations.">
-<link rel="icon" href="/images/favicon.ico">
-<link rel="canonical" href="https://ryanboivin.ca">
-<meta property="og:title" content="Ryan Boivin | Artist, Web Designer & Developer">
-<meta property="og:description" content="Ryan Boivin | Artist, Web Designer & Developer">
+
+<title>Ryan Boivin Digital | Technology, Systems & Research</title>
+
+<meta name="description" content="Ryan Boivin Digital — digital operations, technology, systems development, independent research, policy analysis and creative work.">
+
+<meta name="author" content="Ryan Boivin">
+
+<link rel="canonical" href="https://ryanboivin.ca/">
+
+<meta property="og:title" content="Ryan Boivin Digital">
+<meta property="og:description" content="Digital systems, technology, research and creative work.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://ryanboivin.ca/images/face.jpg"> 
 <meta property="og:url" content="https://ryanboivin.ca/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ryan Boivin | Artist, Web Designer & Developer">
-<meta name="twitter:description" content="Artist, web design, digital services, and strategic consulting for businesses and organizations.">
-<meta name="twitter:image" content="https://ryanboivin.ca/images/face.jpg">
+<meta property="og:image" content="https://ryanboivin.ca/images/face.jpg">
 
+<link rel="icon" href="/images/favicon.ico">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<title>Ryan Boivin | Artist, Web Designer & Developer</title>
-
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-/* ---------------------------
-   Base typography
---------------------------- */
-body, h1,h2,h3,h4,h5,h6 {
-  font-family: "Montserrat", sans-serif;
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-/* ---------------------------
-   Dark theme (minimal)
---------------------------- */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-  background-color: #121212;
-  color: #e0e0e0;
-}
-
-.w3-main {
-  background-color: #121212;
-}
-
-.w3-text-grey {
-  color: #b0b0b0 !important;
+    font-family: 'Montserrat', sans-serif;
+    background: #121212;
+    color: #e0e0e0;
+    line-height: 1.8;
 }
 
 a {
-  color: #9bbcff;
+    color: #9bbcff;
+    text-decoration: none;
+    transition: 0.2s;
 }
 
 a:hover {
-  color: #c7d8ff;
+    color: white;
 }
 
-hr {
-  border-color: #2a2a2a;
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
 }
 
-/* ---------------------------
-   Sidebar image
---------------------------- */
-.bgimg {
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-image: url("/images/toronto1.jpg");
-  min-height: 100%;
-  filter: brightness(0.75);
+section {
+    padding: 85px 0;
 }
 
-/* ---------------------------
-   Buttons & surfaces
---------------------------- */
-.w3-light-grey {
-  background-color: #1e1e1e !important;
-  color: #e0e0e0 !important;
+h1, h2, h3 {
+    font-weight: 600;
 }
 
-.w3-dark-grey {
-  background-color: #2a2a2a !important;
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
 }
 
-.w3-button:hover {
-  background-color: #2a2a2a !important;
+.section-intro {
+    color: #999;
+    max-width: 700px;
+    margin-bottom: 35px;
 }
 
-/* --------------------
-   Research
--------------------- */
-.Research {
-  background-color: #1a1a1a;
-  padding: 16px;
-  margin-bottom: 16px;
-  border-left: 4px solid #443;
+.divider {
+    border: none;
+    height: 1px;
+    background: #292929;
+    margin: 20px 0;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(18,18,18,0.96);
+    border-bottom: 1px solid #292929;
+    backdrop-filter: blur(10px);
+}
+
+.nav-inner {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75px;
+}
+
+.brand {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.brand span {
+    color: #8caeff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #aaa;
+    font-size: 0.85rem;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(18,18,18,0.75), rgba(18,18,18,0.96)),
+        url('/images/toronto1.jpg') center/cover;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: #8caeff;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 7vw, 5rem);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #8caeff;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #999;
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #555;
+    color: #ddd;
+    font-size: 0.85rem;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #8caeff;
+    color: #121212;
+    border-color: #8caeff;
+}
+
+.button.primary {
+    background: #8caeff;
+    color: #121212;
+    border-color: #8caeff;
+}
+
+.button.primary:hover {
+    background: white;
+}
+
+/* DIGITAL SERVICES */
+
+.digital-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.digital-card {
+    background: #1b1b1b;
+    padding: 28px;
+    border: 1px solid #292929;
+    transition: 0.2s;
+}
+
+.digital-card:hover {
+    border-color: #667fae;
+    transform: translateY(-3px);
+}
+
+.digital-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.digital-card p {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.card-number {
+    color: #8caeff;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* ABOUT */
+
+.about-content {
+    max-width: 800px;
+    color: #aaa;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+}
+
+/* RESEARCH */
+
+.research-card {
+    background: #1b1b1b;
+    padding: 24px;
+    margin-bottom: 16px;
+    border-left: 3px solid #667fae;
 }
 
 .pub-type {
-  font-size: 0.85em;
-  text-transform: uppercase;
-  color: #998;
-  margin-bottom: 4px;
+    color: #8caeff;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
 }
 
 .pub-title {
-  font-size: 1.1em;
-  margin-bottom: 6px;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.pub-title a {
+    color: #e0e0e0;
+}
+
+.pub-title a:hover {
+    color: #8caeff;
 }
 
 .pub-desc {
-  color: #b5b5b5;
-}
-/* ---------------------------
-   Hamburger button
---------------------------- */
-.w3-top.w3-button {
-  background-color: #1a1a1a !important;
-  color: #e0e0e0 !important;
+    color: #999;
+    font-size: 0.9rem;
 }
 
-/* ---------------------------
-   Forms
---------------------------- */
-.w3-input {
-  background-color: #1e1e1e;
-  color: #e0e0e0;
-  border: 1px solid #333;
+/* ART */
+
+.art-section {
+    background: #191919;
 }
 
-.w3-input:focus {
-  border-color: #667;
-  outline: none;
+.art-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
 }
 
-/* ---------------------------
-   Footer
---------------------------- */
+.art-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border: 1px solid #333;
+}
+
+.art-text p {
+    color: #999;
+    margin-bottom: 25px;
+}
+
+/* CONTACT */
+
+.contact-content {
+    max-width: 650px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #1e1e1e;
+    color: white;
+    border: 1px solid #333;
+    font-family: inherit;
+}
+
+form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #8caeff;
+}
+
+form button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* FOOTER */
+
 footer {
-      background-color: transparent;
-      padding: 40px 0;
-      text-align: center;
-    }
-
-    footer a {
-      display: inline-block;
-      margin: 0 10px;
-      transition: transform 0.2s, opacity 0.2s;
-    }
-
-    footer a img {
-      width: 40px; /* adjust size as needed */
-      height: 40px;
-      vertical-align: middle;
-    }
-
-    footer a:hover {
-      transform: scale(1.2);
-      opacity: 0.8;
-    }
-.section-divider {
-  border: none;
-  height: 1px;
-  margin: 4rem 0;
-  background: linear-gradient(
-    to right,
-    transparent,
-    #443,
-    transparent
-  );
+    border-top: 1px solid #292929;
+    padding: 45px 0;
+    text-align: center;
 }
 
+.footer-brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    display: inline-block;
+    margin: 0 10px;
+    color: #888;
+    font-size: 0.85rem;
+}
+
+footer p {
+    color: #666;
+    font-size: 0.8rem;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #181818;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        border-bottom: 1px solid #333;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .digital-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .art-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+}
 
 </style>
 </head>
 
 <body>
 
-<!-- Sidebar with image -->
-<nav class="w3-sidebar w3-hide-medium w3-hide-small" style="width:40%">
-  <div class="bgimg"></div>
-</nav>
+<!-- NAVIGATION -->
 
-<!-- Hidden Sidebar -->
-<nav class="w3-sidebar w3-black w3-animate-right w3-xxlarge"
-     style="display:none;padding-top:150px;right:0;z-index:2"
-     id="mySidebar">
-  <a href="javascript:void(0)"
-     onclick="closeNav()"
-     class="w3-button w3-black w3-xxxlarge w3-display-topright"
-     style="padding:0 12px;">
-    <i class="fa fa-remove"></i>
-  </a>
+<nav>
+    <div class="nav-inner">
 
-  <div class="w3-bar-block w3-center">
-   <a href="index.html" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Home</a>
-<a href="index.html#about" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">About</a>
-     <a href="art.html" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Art</a>
-<a href="index.html#Researchs" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Research</a>
-<a href="blog.html" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Blog</a>
-<a href="index.html#contact" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Contact</a>
-  </div>
-</nav>
+        <a href="#" class="brand">
+            RYAN BOIVIN <span>DIGITAL</span>
+        </a>
 
-<!-- Page Content -->
-<div class="w3-main w3-padding-large" style="margin-left:40%">
-
-  <!-- Hamburger -->
-  <span class="w3-button w3-top w3-xxlarge"
-        style="width:auto;right:0;"
-        onclick="openNav()">
-    <i class="fa fa-bars"></i>
-  </span>
-
-  <!-- Header -->
-  <header class="w3-container w3-center" style="padding:128px 16px" id="home">
-    <h1 class="w3-jumbo"><b>Ryan Boivin</b></h1>
-    <p class="w3-text-grey">Visual Artist, Web Design & Development</p>
-
-    <img src="images/toronto1.jpg"
-         class="w3-image w3-hide-large w3-round"
-         style="width:60%; margin:auto; display:block;">
-
-    <a href="#contact" class="w3-button w3-light-grey w3-padding-large w3-margin-top">
-      <i class="fa fa-envelope"></i> Contact
-    </a>
-
-    <a href="#Researchs" class="w3-button w3-light-grey w3-padding-large w3-margin-top">
-      Research
-    </a>
-
-    <a href="pdfs/Resume.pdf" class="w3-button w3-light-grey w3-padding-large w3-margin-top">
-      <i class="fa fa-download"></i> Download Resume
-    </a>
-
-         <a href="https://ryanboivin.ca/art.html" class="w3-button w3-light-grey w3-padding-large w3-margin-top">Art Portfolio</a>
-  </header>
-
-  <!-- About -->
-  <div class="w3-content w3-justify w3-text-grey w3-padding-32" id="about">
-    <h2>About</h2>
-    <hr class="w3-opacity">
-
-<p>I am a visual artist specializing in acrylic painting on canvas, creating original artwork that explores color, texture, composition, and creative expression. My work is driven by a passion for visual storytelling and the ability of art to bring character, emotion, and individuality into a space.</p> 
-    
-<p>Alongside my artistic practice, I bring experience in web design, digital technology, research, and creative consulting. This diverse background informs my approach to art, combining visual creativity with technical knowledge, thoughtful design, and an appreciation for detail.</p> 
-
-<p>My primary focus is creating original acrylic paintings on canvas, developing distinctive visual pieces that reflect creativity, atmosphere, and personal expression. I enjoy exploring different styles, techniques, and subjects while allowing each piece to develop its own identity.</p> 
-
-<p>I am currently open to <strong><a href="#contact">art commissions, original painting projects, creative collaborations and select web design and consulting opportunities</a></strong>. If you're interested in original artwork or have a creative project in mind, <strong><a href="#contact">let’s connect</a></strong>.</p> <hr class="section-divider">
-    <hr class="section-divider">
-
-     
-     
-     <h2 id="Researchs">Research</h2>
-
-    <p class="page-intro">
-      Analytical reports, essays, and opinion pieces produced in the course of
-      independent research and advisory work.
-    </p>
-
-    <div class="Research">
-      <div class="pub-type">Report</div>
-      <div class="pub-title">
-      <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/2026 Canadian Economic Outlook.pdf" target="_blank">2026 Canadian Economic Outlook: Restoring Per-Capita Growth</a>
-      </div>
-      <div class="pub-desc">
-        An analytical report examining a plan to restore Canadian per-capita growth through policy change, productive investment, and strategic household debt reform.
-      </div>
-    </div>
-
-    <div class="Research">
-      <div class="pub-type">Essay</div>
-      <div class="pub-title">
-        <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Decision-Making Under Institutional Constraint.pdf" target="_blank">Decision-Making Under Institutional Constraint: How Incentives Shape Strategic Choices in
-Public and Nonprofit Organizations</a>
-      </div>
-      <div class="pub-desc">
-        A short essay on how institutional incentives shape strategic choices
-        in public and nonprofit organizations.
-      </div>
-    </div>
-
-    <div class="Research">
-      <div class="pub-type">Op-Ed</div>
-      <div class="pub-title">
-         <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Why Accuracy Matters More Than Consensus.pdf" target="_blank">Why Accuracy Matters More Than Consensus</a>
-      </div>
-      <div class="pub-desc">
-        An opinion piece arguing for analytical rigor over narrative comfort
-        in policy and organizational decision-making.
-      </div>
-    </div>
-  </div>
- 
-  <!-- Contact Section -->
-  <div class="w3-padding-32 w3-content w3-text-grey" id="contact" style="margin-bottom:64px">
-    <h2>Contact Me</h2>
-    <hr class="w3-opacity">
-
-    <div class="w3-section">
-    <p>Lets get in touch. Send me a message:</p>
-  <form action="https://formspree.io/f/mykjpyro" method="POST">
-      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required name="Name"></p>
-      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Email" required name="Email"></p>
-      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Subject" required name="Subject"></p>
-      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Message" required name="Message"></p>
-      <p>
-        <button class="w3-button w3-light-grey w3-padding-large" type="submit">
-          <i class="fa fa-paper-plane"></i> SEND MESSAGE
+        <button class="menu-toggle" onclick="toggleMenu()"
+        aria-label="Toggle navigation">
+            ☰
         </button>
-      </p>
-    </form>
-  <!-- End Contact Section -->
-  </div>  
 
-  
- <!-- Footer -->
-  <footer>
-    <a href="mailto:boivinryan1@gmail.com" target="_blank">
-      <img src="icons/email.png" alt="Email">
-    </a>
-    <a href="https://facebook.com/ryan.m.boivin" target="_blank">
-      <img src="icons/facebook.png" alt="Facebook">
-    </a>
-    <a href="https://instagram.com/ryanmichaelboivin" target="_blank">
-      <img src="icons/instagram.png" alt="Instagram">
-    </a>
-    <a href="https://linkedin.com/in/ryanboivin" target="_blank">
-      <img src="icons/linkedin.png" alt="LinkedIn">
-    </a>
-    <a href="https://x.com/RyanBoivin" target="_blank">
-      <img src="icons/x.png" alt="X">
-    </a>
-    <a href="https://youtube.com/@Ryan-Boivin" target="_blank">
-      <img src="icons/youtube.png" alt="YouTube">
-    </a>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#digital">Digital</a>
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="art.html">Art</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+</nav>
 
 
+<!-- HERO -->
 
-<p style="text-align: center;">&copy;2026 Ryan Boivin</p>
-  <!-- End footer -->
-  </footer>
+<header class="hero" id="home">
 
-</div>
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                Independent Digital Portfolio
+            </div>
+
+            <h1>
+                Ryan Boivin<br>
+                <span>Digital.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Technology. Systems. Research.
+            </p>
+
+            <p class="hero-description">
+                Exploring the intersection of digital technology,
+                operational systems, research and analytical thinking.
+                Building practical solutions, developing ideas and
+                applying technology to real-world problems.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#digital" class="button primary">
+                    Explore Digital
+                </a>
+
+                <a href="#research" class="button">
+                    Research & Analysis
+                </a>
+
+                <a href="pdfs/Resume.pdf" class="button">
+                    Download Resume
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- DIGITAL -->
+
+<section id="digital">
+
+    <div class="container">
+
+        <div class="eyebrow">01 / Digital</div>
+
+        <h2>Digital Operations & Technology</h2>
+
+        <p class="section-intro">
+            Practical technology, digital infrastructure and
+            systems-oriented thinking. Focused on improving
+            workflows, organizing information and making technology
+            useful.
+        </p>
+
+        <div class="digital-grid">
+
+            <div class="digital-card">
+
+                <div class="card-number">01</div>
+
+                <h3>Digital Operations</h3>
+
+                <p>
+                    Digital workflows, operational coordination,
+                    process improvement and technology-enabled
+                    organizational support.
+                </p>
+
+            </div>
+
+
+            <div class="digital-card">
+
+                <div class="card-number">02</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Website development, HTML, CSS, JavaScript,
+                    content management and practical web solutions.
+                </p>
+
+            </div>
+
+
+            <div class="digital-card">
+
+                <div class="card-number">03</div>
+
+                <h3>Systems & AI</h3>
+
+                <p>
+                    Exploring AI-assisted workflows, API integration,
+                    prompt engineering and technology-driven
+                    process automation.
+                </p>
+
+            </div>
+
+
+            <div class="digital-card">
+
+                <div class="card-number">04</div>
+
+                <h3>Data & Analysis</h3>
+
+                <p>
+                    Information organization, data tracking,
+                    reporting, performance indicators and
+                    analytical problem-solving.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<hr class="divider">
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="eyebrow">02 / About</div>
+
+        <h2>About Ryan</h2>
+
+        <div class="about-content">
+
+            <p>
+                I am an independent digital professional with
+                experience spanning technology, digital operations,
+                web development, research and organizational systems.
+            </p>
+
+            <p>
+                My approach combines practical technical skills
+                with analytical thinking. I am interested in how
+                technology, information and institutional systems
+                interact, and how they can be used to solve
+                practical problems.
+            </p>
+
+            <p>
+                My work includes digital operations, AI-assisted
+                workflows, website development, information
+                management and independent research.
+            </p>
+
+            <p>
+                Outside of technology and research, I maintain
+                an independent visual art practice focused on
+                original acrylic paintings.
+            </p>
+
+            <a href="pdfs/Resume.pdf" class="button">
+                View Professional Resume
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<hr class="divider">
+
+
+<!-- RESEARCH -->
+
+<section id="research">
+
+    <div class="container">
+
+        <div class="eyebrow">03 / Research</div>
+
+        <h2>Research & Analysis</h2>
+
+        <p class="section-intro">
+            Independent research, analytical reports and essays
+            examining economic policy, institutional systems,
+            organizational decision-making and public affairs.
+        </p>
+
+
+        <div class="research-card">
+
+            <div class="pub-type">Report</div>
+
+            <div class="pub-title">
+
+                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/2026%20Canadian%20Economic%20Outlook.pdf"
+                target="_blank">
+
+                    2026 Canadian Economic Outlook:
+                    Restoring Per-Capita Growth
+
+                </a>
+
+            </div>
+
+            <div class="pub-desc">
+
+                An analytical report examining a plan to restore
+                Canadian per-capita growth through policy change,
+                productive investment and strategic household
+                debt reform.
+
+            </div>
+
+        </div>
+
+
+        <div class="research-card">
+
+            <div class="pub-type">Essay</div>
+
+            <div class="pub-title">
+
+                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Decision-Making%20Under%20Institutional%20Constraint.pdf"
+                target="_blank">
+
+                    Decision-Making Under Institutional Constraint:
+                    How Incentives Shape Strategic Choices in
+                    Public and Nonprofit Organizations
+
+                </a>
+
+            </div>
+
+            <div class="pub-desc">
+
+                An examination of how institutional incentives
+                influence strategic choices and organizational
+                decision-making.
+
+            </div>
+
+        </div>
+
+
+        <div class="research-card">
+
+            <div class="pub-type">Op-Ed</div>
+
+            <div class="pub-title">
+
+                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Why%20Accuracy%20Matters%20More%20Than%20Consensus.pdf"
+                target="_blank">
+
+                    Why Accuracy Matters More Than Consensus
+
+                </a>
+
+            </div>
+
+            <div class="pub-desc">
+
+                An opinion piece arguing for analytical rigour
+                over narrative comfort in policy and organizational
+                decision-making.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ART PORTFOLIO -->
+
+<section class="art-section" id="art">
+
+    <div class="container">
+
+        <div class="eyebrow">04 / Creative Work</div>
+
+        <div class="art-content">
+
+            <div class="art-text">
+
+                <h2>Art & Visual Expression</h2>
+
+                <p>
+                    Alongside digital technology and research,
+                    I maintain an independent visual art practice.
+                    My work focuses primarily on original acrylic
+                    paintings, exploring colour, composition,
+                    atmosphere and visual storytelling.
+                </p>
+
+                <p>
+                    From landscapes to experimental compositions,
+                    each painting represents an opportunity to
+                    explore a different visual perspective.
+                </p>
+
+                <a href="art.html" class="button primary">
+                    Explore Art Portfolio →
+                </a>
+
+            </div>
+
+            <div>
+
+                <img src="images/toronto1.jpg"
+                     alt="Ryan Boivin creative portfolio"
+                     class="art-image">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <div class="eyebrow">05 / Contact</div>
+
+        <h2>Get in Touch</h2>
+
+        <p class="section-intro">
+            For professional opportunities, digital projects,
+            research collaborations, art commissions or general
+            inquiries.
+        </p>
+
+        <div class="contact-content">
+
+            <form action="https://formspree.io/f/mykjpyro"
+                  method="POST">
+
+                <input type="text"
+                       name="Name"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       name="Email"
+                       placeholder="Your Email"
+                       required>
+
+                <input type="text"
+                       name="Subject"
+                       placeholder="Subject"
+                       required>
+
+                <textarea name="Message"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="submit" class="button primary">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-brand">
+            RYAN BOIVIN DIGITAL
+        </div>
+
+        <p>
+            Technology. Systems. Research. Creativity.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#digital">Digital</a>
+
+            <a href="#research">Research</a>
+
+            <a href="art.html">Art</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <p>
+            &copy; 2026 Ryan Boivin. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
 
 <script>
-function openNav() {
-  document.getElementById("mySidebar").style.width = "60%";
-  document.getElementById("mySidebar").style.display = "block";
+
+function toggleMenu() {
+
+    document.getElementById("navLinks")
+    .classList.toggle("active");
+
 }
 
-function closeNav() {
-  document.getElementById("mySidebar").style.display = "none";
-}
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        document.getElementById("navLinks")
+        .classList.remove("active");
+
+    });
+
+});
+
 </script>
 
 </body>
