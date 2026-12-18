@@ -24,14 +24,67 @@
     a { color: #9bbcff; text-decoration: none; transition: .2s; }
     a:hover { color: #fff; }
     .container { width: 90%; max-width: 1100px; margin: auto; }
-    nav { position: sticky; top: 0; z-index: 100; background: rgba(18,18,18,.96); border-bottom: 1px solid #292929; backdrop-filter: blur(10px); }
-    .nav-inner { width: 90%; max-width: 1100px; min-height: 75px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-    .brand { color: #fff; font-size: 1.05rem; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
-    .brand span { color: #8caeff; }
-    .nav-links { display: flex; gap: 24px; align-items: center; }
-    .nav-links a { color: #aaa; font-size: .82rem; }
-    .nav-links a:hover, .nav-links a[aria-current="page"] { color: #8caeff; }
+   
+  
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(18,18,18,0.96);
+    border-bottom: 1px solid #292929;
+    backdrop-filter: blur(10px);
+}
+
+.nav-inner {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75px;
+}
+
+.brand {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.brand span {
+    color: #8caeff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #aaa;
+    font-size: 0.85rem;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+    
     .menu-toggle { display: none; border: 0; background: none; color: white; font-size: 1.7rem; cursor: pointer; }
+    
     .hero { min-height: 440px; display: flex; align-items: center; position: relative; overflow: hidden; background: linear-gradient(90deg, rgba(18,18,18,.96), rgba(18,18,18,.72) 55%, rgba(18,18,18,.42)), linear-gradient(rgba(18,18,18,.15), rgba(18,18,18,.45)), url('/images/Neon Android Overlooking the Cyberpunk City.png') center 42%/cover; border-bottom: 1px solid #292929; }
     .hero-content { padding: 90px 0; max-width: 760px; }
     .eyebrow { color: #8caeff; font-size: .76rem; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 18px; }
