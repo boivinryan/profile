@@ -1,425 +1,391 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Data-driven political, economic, and operational analysis for high-stakes decisions.">
-<link rel="icon" href="/images/favicon.ico">
-<link rel="canonical" href="https://ryanboivin.ca">
-<meta property="og:title" content="Ryan Boivin | Professional Portfolio">
-<meta property="og:description" content="Political and Economic Analysis.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://ryanboivin.ca/images/social-share.jpg">
-<meta property="og:url" content="https://ryanboivin.ca/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ryan Boivin | Professional Portfolio">
-<meta name="twitter:description" content="Data-driven political, economic, and operational analysis for high-stakes decisions.">
-<meta name="twitter:image" content="https://ryanboivin.ca/images/social-share.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Notes, analysis, and long-form writing by Ryan Boivin on politics, economics, international affairs, and systems.">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="canonical" href="https://ryanboivin.ca/blog.html">
 
+  <meta property="og:title" content="Ryan Boivin | Blog">
+  <meta property="og:description" content="Notes, analysis, and long-form writing on politics, economics, and international affairs.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ryanboivin.ca/images/social-share.jpg">
+  <meta property="og:url" content="https://ryanboivin.ca/blog.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ryan Boivin | Blog">
+  <meta name="twitter:description" content="Notes, analysis, and long-form writing on politics, economics, and international affairs.">
+  <meta name="twitter:image" content="https://ryanboivin.ca/images/social-share.jpg">
 
-<title>Ryan Boivin | Professional Portfolio</title>
+  <title>Blog | Ryan Boivin</title>
 
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
-<style>
+  <style>
+    :root {
+      --background: #121212;
+      --surface: #1b1b1b;
+      --surface-hover: #222831;
+      --text: #e0e0e0;
+      --muted: #a8adb7;
+      --accent: #8caeff;
+      --border: #2b2f36;
+      --max-width: 1120px;
+    }
 
-  /* ---------------------------
-   Base typography
---------------------------- */
-body, h1,h2,h3,h4,h5,h6 {
-  font-family: "Montserrat", sans-serif;
-}
+    * { box-sizing: border-box; }
 
-/* ---------------------------
-   Dark theme (minimal)
---------------------------- */
-body {
-  background-color: #121212;
-  color: #e0e0e0;
-}
+    html { scroll-behavior: smooth; }
 
-.w3-main {
-  background-color: #121212;
-}
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: "Montserrat", sans-serif;
+      line-height: 1.7;
+    }
 
-.w3-text-grey {
-  color: #b0b0b0 !important;
-}
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color .2s ease, opacity .2s ease;
+    }
 
-a {
-  color: #9bbcff;
-}
+    a:hover { color: #c7d8ff; }
 
-a:hover {
-  color: #c7d8ff;
-}
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 72px;
+      padding: 0 max(5vw, calc((100vw - var(--max-width)) / 2));
+      background: rgba(18, 18, 18, .94);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      backdrop-filter: blur(14px);
+    }
 
-hr {
-  border-color: #2a2a2a;
-}
+    .brand {
+      color: var(--text);
+      font-size: .9rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      white-space: nowrap;
+    }
 
-/* ---------------------------
-   Sidebar image
---------------------------- */
-.bgimg {
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-image: url("/images/ryan.jpg");
-  min-height: 100%;
-  filter: brightness(0.75);
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2vw, 28px);
+    }
 
-/* ---------------------------
-   Buttons & surfaces
---------------------------- */
-.w3-light-grey {
-  background-color: #1e1e1e !important;
-  color: #e0e0e0 !important;
-}
+    .nav-links a {
+      color: #c4c8d0;
+      font-size: .82rem;
+      font-weight: 600;
+    }
 
-.w3-dark-grey {
-  background-color: #2a2a2a !important;
-}
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] { color: var(--accent); }
 
-.w3-button:hover {
-  background-color: #2a2a2a !important;
-}
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
 
-/* --------------------
-   Publications
--------------------- */
-.publication {
-  background-color: #1a1a1a;
-  padding: 16px;
-  margin-bottom: 16px;
-  border-left: 4px solid #443;
-}
+    .hero {
+      position: relative;
+      display: flex;
+      align-items: center;
+      min-height: 330px;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(12,14,19,.94), rgba(12,14,19,.66)),
+        url("/images/Neon Android Overlooking the Cyberpunk City.png") center 43% / cover no-repeat;
+      border-bottom: 1px solid var(--border);
+    }
 
-.pub-type {
-  font-size: 0.85em;
-  text-transform: uppercase;
-  color: #998;
-  margin-bottom: 4px;
-}
+    .hero-inner {
+      width: min(var(--max-width), 90%);
+      margin: 0 auto;
+      padding: 76px 0 82px;
+    }
 
-.pub-title {
-  font-size: 1.1em;
-  margin-bottom: 6px;
-}
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
 
-.pub-desc {
-  color: #b5b5b5;
-}
-/* ---------------------------
-   Hamburger button
---------------------------- */
-.w3-top.w3-button {
-  background-color: #1a1a1a !important;
-  color: #e0e0e0 !important;
-}
+    h1 {
+      margin: 0;
+      color: #fff;
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      font-weight: 800;
+      letter-spacing: -.055em;
+      line-height: 1.08;
+    }
 
-/* ---------------------------
-   Forms
---------------------------- */
-.w3-input {
-  background-color: #1e1e1e;
-  color: #e0e0e0;
-  border: 1px solid #333;
-}
+    .hero-subtitle {
+      max-width: 620px;
+      margin: 20px 0 0;
+      color: #d0d4dd;
+      font-size: clamp(1rem, 2vw, 1.15rem);
+    }
 
-.w3-input:focus {
-  border-color: #667;
-  outline: none;
-}
+    main {
+      width: min(900px, 88%);
+      margin: 0 auto;
+      padding: 66px 0 90px;
+    }
 
-/* ---------------------------
-   Footer
---------------------------- */
-footer {
-      background-color: transparent;
-      padding: 40px 0;
+    .section-heading {
+      margin: 0 0 10px;
+      font-size: clamp(1.55rem, 3vw, 2rem);
+      font-weight: 700;
+      letter-spacing: -.035em;
+    }
+
+    .section-intro {
+      margin: 0 0 32px;
+      color: var(--muted);
+    }
+
+    .blog-list {
+      display: grid;
+      gap: 18px;
+    }
+
+    .blog-post {
+      position: relative;
+      padding: 28px 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+
+    .blog-post:hover {
+      transform: translateY(-3px);
+      background: var(--surface-hover);
+      border-color: rgba(140,174,255,.45);
+    }
+
+    .blog-meta {
+      margin-bottom: 9px;
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    .blog-title {
+      margin: 0 0 10px;
+      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .blog-title a { color: var(--text); }
+    .blog-title a:hover { color: var(--accent); }
+
+    .blog-excerpt {
+      max-width: 760px;
+      margin: 0;
+      color: #b8bdc7;
+      font-size: .96rem;
+    }
+
+    .read-link {
+      display: inline-block;
+      margin-top: 17px;
+      color: var(--accent);
+      font-size: .85rem;
+      font-weight: 700;
+    }
+
+    .read-link i { margin-left: 5px; }
+
+    footer {
+      padding: 34px 20px 26px;
+      border-top: 1px solid var(--border);
       text-align: center;
     }
 
-    footer a {
-      display: inline-block;
-      margin: 0 10px;
-      transition: transform 0.2s, opacity 0.2s;
+    .social-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 22px;
     }
 
-    footer a img {
-      width: 40px; /* adjust size as needed */
-      height: 40px;
-      vertical-align: middle;
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      opacity: .78;
+      transition: transform .2s ease, opacity .2s ease;
     }
 
-    footer a:hover {
-      transform: scale(1.2);
-      opacity: 0.8;
-    }
-.section-divider {
-  border: none;
-  height: 1px;
-  margin: 4rem 0;
-  background: linear-gradient(
-    to right,
-    transparent,
-    #443,
-    transparent
-  );
-}
-
-
-
-
-/* Blog entries */
-.blog-post {
-  background-color: #1a1a1a;
-  padding: 20px;
-  margin-bottom: 24px;
-  border-left: 4px solid #444;
-}
-
-.blog-title {
-  font-size: 1.25em;
-  margin-bottom: 6px;
-}
-
-.blog-meta {
-  font-size: 0.85em;
-  color: #999;
-  margin-bottom: 12px;
-}
-
-.blog-excerpt {
-  color: #b5b5b5;
-}
-
-
-/* ---------------------------
-   Sidebar image
---------------------------- */
-.bgimg {
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-image: url("/images/ryan.jpg");
-  min-height: 100%;
-  filter: brightness(0.75);
-}
-
-/* ---------------------------
-   Buttons & surfaces
---------------------------- */
-.w3-light-grey {
-  background-color: #1e1e1e !important;
-  color: #e0e0e0 !important;
-}
-
-.w3-dark-grey {
-  background-color: #2a2a2a !important;
-}
-
-.w3-button:hover {
-  background-color: #2a2a2a !important;
-}
-
-/* --------------------
-   Publications
--------------------- */
-.publication {
-  background-color: #1a1a1a;
-  padding: 16px;
-  margin-bottom: 16px;
-  border-left: 4px solid #444;
-}
-
-.pub-type {
-  font-size: 0.85em;
-  text-transform: uppercase;
-  color: #999;
-  margin-bottom: 4px;
-}
-
-.pub-title {
-  font-size: 1.1em;
-  margin-bottom: 6px;
-}
-
-.pub-desc {
-  color: #b5b5b5;
-}
-/* ---------------------------
-   Hamburger button
---------------------------- */
-.w3-top.w3-button {
-  background-color: #1a1a1a !important;
-  color: #e0e0e0 !important;
-}
-
-/* ---------------------------
-   Forms
---------------------------- */
-.w3-input {
-  background-color: #1e1e1e;
-  color: #e0e0e0;
-  border: 1px solid #333;
-}
-
-.w3-input:focus {
-  border-color: #666;
-  outline: none;
-}
-
-/* ---------------------------
-   Footer
---------------------------- */
-footer {
-      background-color: transparent;
-      padding: 40px 0;
-      text-align: center;
+    .social-links a:hover {
+      transform: translateY(-3px);
+      opacity: 1;
     }
 
-    footer a {
-      display: inline-block;
-      margin: 0 10px;
-      transition: transform 0.2s, opacity 0.2s;
+    .social-links img {
+      display: block;
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
     }
 
-    footer a img {
-      width: 40px; /* adjust size as needed */
-      height: 40px;
-      vertical-align: middle;
+    .copyright {
+      margin: 0;
+      color: #858b96;
+      font-size: .8rem;
     }
 
-    footer a:hover {
-      transform: scale(1.2);
-      opacity: 0.8;
+    @media (max-width: 760px) {
+      .site-nav {
+        min-height: 66px;
+        padding: 0 5%;
+        flex-wrap: wrap;
+      }
+
+      .brand { font-size: .78rem; }
+      .menu-toggle { display: inline-flex; }
+
+      .nav-links {
+        display: none;
+        flex: 0 0 100%;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        padding: 0 0 14px;
+      }
+
+      .nav-links.is-open { display: flex; }
+
+      .nav-links a {
+        padding: 11px 4px;
+        border-top: 1px solid rgba(255,255,255,.06);
+      }
+
+      .hero { min-height: 270px; }
+      .hero-inner { padding: 62px 0; }
+      main { padding: 48px 0 66px; }
+      .blog-post { padding: 23px 21px; }
     }
-.section-divider {
-  border: none;
-  height: 1px;
-  margin: 4rem 0;
-  background: linear-gradient(
-    to right,
-    transparent,
-    #444,
-    transparent
-  );
-}
 
-
-</style>
-
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="index.html">RYAN BOIVIN DIGITAL</a>
 
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+      <i class="fa fa-bars" aria-hidden="true"></i>
+    </button>
 
-<!-- Sidebar with image -->
-<nav class="w3-sidebar w3-hide-medium w3-hide-small" style="width:40%">
-  <div class="bgimg"></div>
-</nav>
+    <div class="nav-links" id="primary-navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#digital">Digital</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#research">Research</a>
+      <a href="art.html">Art</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
 
-<!-- Hidden Sidebar -->
-<nav class="w3-sidebar w3-black w3-animate-right w3-xxlarge"
-     style="display:none;padding-top:150px;right:0;z-index:2"
-     id="mySidebar">
-  <a href="javascript:void(0)"
-     onclick="closeNav()"
-     class="w3-button w3-black w3-xxxlarge w3-display-topright"
-     style="padding:0 12px;">
-    <i class="fa fa-remove"></i>
-  </a>
-
-   <div class="w3-bar-block w3-center">
-   <a href="index.html" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Home</a>
-<a href="index.html#about" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">About</a>
-     <a href="art.html" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Art</a>
-<a href="index.html#Researchs" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Research</a>
-<a href="blog.html" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Blog</a>
-<a href="index.html#contact" class="w3-bar-item w3-button w3-text-grey" onclick="closeNav()">Contact</a>
-  </div>
-</nav>
-
-<!-- Page Content -->
-<div class="w3-main w3-padding-large" style="margin-left:40%">
-
-  <!-- Hamburger -->
-  <span class="w3-button w3-top w3-xxlarge"
-        style="width:auto;right:0;"
-        onclick="openNav()">
-    <i class="fa fa-bars"></i>
-  </span>
-  <!-- Header -->
-  <header class="w3-container w3-center" style="padding:96px 16px">
-    <h1 class="w3-jumbo"><b>Blog</b></h1>
-    <p class="w3-text-grey">
-      Notes, analysis, and long-form writing.
-    </p>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Ideas · Analysis · Perspective</p>
+      <h1>Blog</h1>
+      <p class="hero-subtitle">Notes, analysis, and long-form writing on politics, economics, international affairs, and the forces shaping public life.</p>
+    </div>
   </header>
 
-  <!-- Blog List -->
-  <div class="w3-content w3-padding-32">
+  <main>
+    <section aria-labelledby="latest-writing">
+      <h2 class="section-heading" id="latest-writing">Latest writing</h2>
+      <p class="section-intro">Selected commentary and longer-form analysis.</p>
 
- <div class="blog-post">
-    <div class="blog-title">
-      <a href="/blog/the-future-of-canada-us-relations.html">The Future of Canada-U.S. Relations</a>
-    </div>
-    <div class="blog-meta">
-      February 2026 · International Trade
-    </div>
-    <div class="blog-excerpt">
-      An analysis of the structural, economic, and political forces shaping the future of Canada–U.S. relations in a period of strategic realignment.
-    </div>
-  </div>
+      <div class="blog-list">
+        <article class="blog-post">
+          <div class="blog-meta">February 2026 <span aria-hidden="true">·</span> International Trade</div>
+          <h3 class="blog-title">
+            <a href="/blog/the-future-of-canada-us-relations.html">The Future of Canada-U.S. Relations</a>
+          </h3>
+          <p class="blog-excerpt">An analysis of the structural, economic, and political forces shaping the future of Canada–U.S. relations in a period of strategic realignment.</p>
+          <a class="read-link" href="/blog/the-future-of-canada-us-relations.html">Read article <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
 
-  <!-- Blog List ADD MORE HERE -->
+        <!-- Add future blog-post articles here using the same article structure. -->
+      </div>
+    </section>
+  </main>
 
-
- <!-- Footer -->
   <footer>
-    <a href="mailto:boivinryan1@gmail.com" target="_blank">
-      <img src="icons/email.png" alt="Email">
-    </a>
-    <a href="https://facebook.com/ryan.m.boivin" target="_blank">
-      <img src="icons/facebook.png" alt="Facebook">
-    </a>
-    <a href="https://instagram.com/ryanmichaelboivin" target="_blank">
-      <img src="icons/instagram.png" alt="Instagram">
-    </a>
-    <a href="https://linkedin.com/in/ryanboivin" target="_blank">
-      <img src="icons/linkedin.png" alt="LinkedIn">
-    </a>
-    <a href="https://x.com/RyanBoivin" target="_blank">
-      <img src="icons/x.png" alt="X">
-    </a>
-    <a href="https://youtube.com/@Ryan-Boivin" target="_blank">
-      <img src="icons/youtube.png" alt="YouTube">
-    </a>
-
-
-
-<p style="text-align: center;">&copy;2026 Ryan Boivin</p>
-  <!-- End footer -->
+    <div class="social-links" aria-label="Social media links">
+      <a href="mailto:boivinryan1@gmail.com" aria-label="Email Ryan"><img src="icons/email.png" alt=""></a>
+      <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="icons/facebook.png" alt=""></a>
+      <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="icons/instagram.png" alt=""></a>
+      <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="icons/linkedin.png" alt=""></a>
+      <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="icons/x.png" alt=""></a>
+      <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="icons/youtube.png" alt=""></a>
+    </div>
+    <p class="copyright">&copy; 2026 Ryan Boivin</p>
   </footer>
 
-</div>
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".nav-links");
 
-<script>
-function openNav() {
-  document.getElementById("mySidebar").style.width = "60%";
-  document.getElementById("mySidebar").style.display = "block";
-}
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      menuToggle.innerHTML = isOpen
+        ? '<i class="fa fa-times" aria-hidden="true"></i>'
+        : '<i class="fa fa-bars" aria-hidden="true"></i>';
+    });
 
-function closeNav() {
-  document.getElementById("mySidebar").style.display = "none";
-}
-</script>
-
+    navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+        menuToggle.innerHTML = '<i class="fa fa-bars" aria-hidden="true"></i>';
+      });
+    });
+  </script>
 </body>
 </html>
-
