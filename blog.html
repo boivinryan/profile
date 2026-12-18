@@ -117,73 +117,62 @@ a:hover {
 }
 
 /* HERO */
-
 .hero {
-    position: relative;
+    min-height: 440px;
     display: flex;
     align-items: center;
-    min-height: 380px;
+    position: relative;
     overflow: hidden;
     background:
-        linear-gradient(
-            90deg,
-            rgba(12,14,19,.95),
-            rgba(12,14,19,.72) 55%,
-            rgba(12,14,19,.42)
-        ),
-        url("/images/Neon Android Overlooking the Cyberpunk City.png")
-        center 43% / cover no-repeat;
-    border-bottom: 1px solid var(--border);
+        linear-gradient(90deg, rgba(18,18,18,.96), rgba(18,18,18,.72) 55%, rgba(18,18,18,.42)),
+        linear-gradient(rgba(18,18,18,.15), rgba(18,18,18,.45)),
+        url('/images/Neon Android Overlooking the Cyberpunk City.png')
+        center 42% / cover;
+    border-bottom: 1px solid #292929;
 }
 
 .hero .container {
-    width: min(var(--max-width), 90%);
-    margin: 0 auto;
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
 }
 
 .hero-content {
+    padding: 90px 0;
     max-width: 760px;
-    padding: 80px 0;
 }
 
 .eyebrow {
-    margin-bottom: 14px;
-    color: var(--accent);
+    color: #8caeff;
     font-size: .76rem;
-    font-weight: 700;
-    letter-spacing: .18em;
     text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
 }
 
 .subline {
-    margin-bottom: 15px;
-    color: var(--accent);
-    font-size: .82rem;
-    font-weight: 600;
+    color: #8caeff;
+    font-size: .85rem;
     letter-spacing: 2px;
     text-transform: uppercase;
+    margin-bottom: 18px;
 }
 
 h1 {
-    margin: 0;
-    color: white;
-    font-size: clamp(2.8rem, 7vw, 5rem);
-    font-weight: 800;
-    letter-spacing: -.055em;
-    line-height: 1.1;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.12;
+    font-weight: 600;
+    margin-bottom: 18px;
 }
 
 h1 span {
-    color: var(--accent);
+    color: #8caeff;
 }
 
 .hero p {
+    color: #bbb;
     max-width: 650px;
-    margin-top: 22px;
-    color: #c0c5cf;
-    font-size: 1rem;
 }
-
 /* MAIN CONTENT */
 
 main {
@@ -358,15 +347,14 @@ footer p {
         padding: 12px 4px;
         border-top: 1px solid rgba(255,255,255,.06);
     }
+.hero {
+    min-height: 390px;
+    background-position: 58% center;
+}
 
-    .hero {
-        min-height: 310px;
-        background-position: 58% center;
-    }
-
-    .hero-content {
-        padding: 65px 0;
-    }
+.hero-content {
+    padding: 70px 0;
+}
 
     main {
         padding: 55px 0 70px;
