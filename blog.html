@@ -79,31 +79,62 @@
       white-space: nowrap;
     }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: clamp(14px, 2vw, 28px);
-    }
+/* NAVIGATION */
 
-    .nav-links a {
-      color: #c4c8d0;
-      font-size: .82rem;
-      font-weight: 600;
-    }
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(18,18,18,0.96);
+    border-bottom: 1px solid #292929;
+    backdrop-filter: blur(10px);
+}
 
-    .nav-links a:hover,
-    .nav-links a[aria-current="page"] { color: var(--accent); }
+.nav-inner {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75px;
+}
 
-    .menu-toggle {
-      display: none;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px 12px;
-      background: var(--surface);
-      color: var(--text);
-      font-size: 1.15rem;
-      cursor: pointer;
-    }
+.brand {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.brand span {
+    color: #8caeff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #aaa;
+    font-size: 0.85rem;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
 
     .hero {
       position: relative;
@@ -353,17 +384,38 @@
     </section>
   </main>
 
-  <footer>
-    <div class="social-links" aria-label="Social media links">
-      <a href="mailto:boivinryan1@gmail.com" aria-label="Email Ryan"><img src="icons/email.png" alt=""></a>
-      <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="icons/facebook.png" alt=""></a>
-      <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="icons/instagram.png" alt=""></a>
-      <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="icons/linkedin.png" alt=""></a>
-      <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="icons/x.png" alt=""></a>
-      <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="icons/youtube.png" alt=""></a>
+ <!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+    <div class="footer-links">
+
+        <a href="mailto:boivinryan1@gmail.com" rel="noopener">Email</a>
+        <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener">X</a>
+        <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener">YouTube</a>
+
     </div>
-    <p class="copyright">&copy; 2026 Ryan Boivin</p>
-  </footer>
+
+    <p>© 2026 Ryan Boivin. All rights reserved.</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="index.html#research">Research</a>
+        <a href="art.html">Art</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#contact">Contact</a>
+
+    </div>
+
+</div>
+
+</footer>
 
   <script>
     const menuToggle = document.querySelector(".menu-toggle");
