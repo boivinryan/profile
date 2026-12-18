@@ -24,299 +24,209 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <style>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Montserrat', sans-serif; background: #121212; color: #e0e0e0; line-height: 1.8; }
-    a { color: #9bbcff; text-decoration: none; transition: .2s; }
-    a:hover { color: #fff; }
-    .container { width: 90%; max-width: 1100px; margin: auto; }
-   
-  
-/* NAVIGATION */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: #121212;
+    color: #e0e0e0;
+    line-height: 1.8;
+  }
+  a { color: #9bbcff; text-decoration: none; transition: color .2s ease; }
+  a:hover { color: #fff; }
+  .container { width: 90%; max-width: 1100px; margin: auto; }
 
-nav {
+  /* Navigation — shared layout with art.html */
+  nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(18,18,18,0.96);
+    background: rgba(18,18,18,.96);
     border-bottom: 1px solid #292929;
     backdrop-filter: blur(10px);
-}
-
-.nav-inner {
+  }
+  .nav-inner {
     width: 90%;
     max-width: 1100px;
+    min-height: 75px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    min-height: 75px;
-}
-
-.brand {
+  }
+  .brand {
+    color: #fff;
     font-size: 1.15rem;
     font-weight: 700;
     letter-spacing: 1px;
-    color: white;
-}
-
-.brand span {
-    color: #8caeff;
-}
-
-.nav-links {
-    display: flex;
-    gap: 28px;
-    align-items: center;
-}
-
-.nav-links a {
-    color: #aaa;
-    font-size: 0.85rem;
-}
-
-.nav-links a:hover {
-    color: white;
-}
-
-.menu-toggle {
+    white-space: nowrap;
+  }
+  .brand span { color: #8caeff; }
+  .nav-links { display: flex; align-items: center; gap: 28px; }
+  .nav-links a { color: #aaa; font-size: .85rem; }
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] { color: #fff; }
+  .menu-toggle {
     display: none;
+    border: 0;
     background: none;
-    border: none;
-    color: white;
+    color: #fff;
     font-size: 1.7rem;
     cursor: pointer;
-}
+    line-height: 1;
+  }
 
-    
-    .menu-toggle { display: none; border: 0; background: none; color: white; font-size: 1.7rem; cursor: pointer; }
-    
-    .hero { min-height: 440px; display: flex; align-items: center; position: relative; overflow: hidden; background: linear-gradient(90deg, rgba(18,18,18,.96), rgba(18,18,18,.72) 55%, rgba(18,18,18,.42)), linear-gradient(rgba(18,18,18,.15), rgba(18,18,18,.45)), url('/images/Neon Android Overlooking the Cyberpunk City.png') center 42%/cover; border-bottom: 1px solid #292929; }
-    .hero-content { padding: 90px 0; max-width: 760px; }
-    .eyebrow { color: #8caeff; font-size: .76rem; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 18px; }
-    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.12; font-weight: 600; margin-bottom: 18px; }
-    h1 span { color: #8caeff; }
-    .hero p { color: #bbb; max-width: 650px; }
-    .hero .subline { color: #8caeff; font-size: .85rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
-    section { padding: 75px 0; }
-    .section-heading { font-size: 1.65rem; font-weight: 600; margin-bottom: 12px; }
-    .section-intro { color: #999; max-width: 760px; margin-bottom: 30px; font-size: .92rem; }
-    .divider { border: 0; height: 1px; background: #292929; }
-    .artist-panel { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; background: #1b1b1b; border: 1px solid #292929; padding: 32px; }
-    .about-text { color: #aaa; max-width: 760px; font-size: .9rem; }
-    .about-text p + p { margin-top: 14px; }
-    .signature { width: 170px; max-width: 100%; filter: contrast(1.08); opacity: .9; }
-    .proposal-row { margin-top: 25px; }
-    .button { display: inline-block; padding: 11px 19px; border: 1px solid #555; color: #ddd; font-size: .82rem; }
-    .button.primary { background: #8caeff; border-color: #8caeff; color: #121212; font-weight: 600; }
-    .button:hover { background: white; border-color: white; color: #121212; }
-    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
-    .artwork { background: #1b1b1b; border: 1px solid #292929; overflow: hidden; display: flex; flex-direction: column; min-width: 0; transition: transform .25s, border-color .25s; }
-    .artwork:hover { transform: translateY(-4px); border-color: #667fae; }
-    .artwork-image-container { width: 100%; height: 390px; background: #15191e; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .artwork-image { width: 100%; height: 100%; object-fit: contain; display: block; }
-    .artwork-info { padding: 19px; flex-grow: 1; }
-    .artwork-kicker { color: #8caeff; text-transform: uppercase; font-size: .68rem; letter-spacing: 2px; margin-bottom: 7px; }
-    .artwork-title { font-size: 1rem; letter-spacing: .4px; margin: 0 0 7px; font-weight: 600; }
-    .artwork-meta { color: #999; font-size: .8rem; line-height: 1.7; }
-    .artwork-medium { color: #8caeff; font-size: .7rem; letter-spacing: 1.3px; text-transform: uppercase; margin-top: 9px; }
-    .artwork-featured { border-color: #526b9b; }
-    .artwork-featured .artwork-image-container { height: 460px; background: #10151c; }
-    .artwork-featured .artwork-image { object-fit: cover; }
-    footer { border-top: 1px solid #292929; padding: 38px 0; text-align: center; color: #777; font-size: .78rem; }
-    .footer-links { margin: 15px 0; }
-    .footer-links a { display: inline-block; margin: 0 10px; color: #888; }
-    .footer-links a:hover { color: #8caeff; }
-    @media (max-width: 768px) {
-      .menu-toggle { display: block; }
-      .nav-links { display: none; position: absolute; top: 75px; left: 0; width: 100%; background: #181818; flex-direction: column; padding: 24px; gap: 18px; border-bottom: 1px solid #333; }
-      .nav-links.active { display: flex; }
-      .hero { min-height: 390px; background-position: 58% center; }
-      .hero-content { padding: 70px 0; }
-      section { padding: 55px 0; }
-      .artist-panel { grid-template-columns: 1fr; }
-      .signature { width: 145px; }
-      .artwork-image-container { height: 320px; }
-      .artwork-featured .artwork-image-container { height: 360px; }
-    }
-    @media (max-width: 540px) {
-      .gallery { grid-template-columns: 1fr; gap: 18px; }
-      .artwork-image-container { height: 390px; }
-      .artwork-featured .artwork-image-container { height: 390px; }
-      .artist-panel { padding: 23px; }
-    }
-/* BLOG ARTICLES */
+  /* Hero — dimensions and spacing match art.html */
+  .hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(90deg, rgba(18,18,18,.96), rgba(18,18,18,.72) 55%, rgba(18,18,18,.42)),
+      linear-gradient(rgba(18,18,18,.15), rgba(18,18,18,.45)),
+      url('/images/Neon Android Overlooking the Cyberpunk City.png') center 42%/cover;
+    border-bottom: 1px solid #292929;
+  }
+  .hero-content { padding: 90px 0; max-width: 760px; }
+  .eyebrow {
+    color: #8caeff;
+    font-size: .76rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.12;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  h1 span { color: #8caeff; }
+  .hero p { color: #bbb; max-width: 650px; }
+  .hero .subline {
+    color: #8caeff;
+    font-size: .85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
 
-.blog-list {
-    display: grid;
-    gap: 20px;
-}
-
-.blog-post {
+  /* Blog content */
+  .blog-main { max-width: 900px; }
+  section { padding: 75px 0; }
+  .section-heading {
+    font-size: 1.65rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .section-intro {
+    color: #999;
+    max-width: 760px;
+    margin-bottom: 30px;
+    font-size: .92rem;
+  }
+  .blog-list { display: grid; gap: 20px; }
+  .blog-post {
     position: relative;
     padding: 32px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    transition:
-        transform .25s ease,
-        border-color .25s ease,
-        background .25s ease;
-}
-
-.blog-post:hover {
+    background: #1b1b1b;
+    border: 1px solid #292929;
+    transition: transform .25s ease, border-color .25s ease, background .25s ease;
+  }
+  .blog-post:hover {
     transform: translateY(-4px);
-    background: var(--surface-hover);
+    background: #202020;
     border-color: rgba(140,174,255,.55);
-}
-
-.blog-meta {
+  }
+  .blog-meta {
     margin-bottom: 12px;
-    color: var(--accent);
+    color: #8caeff;
     font-size: .72rem;
     font-weight: 700;
     letter-spacing: .12em;
     text-transform: uppercase;
-}
-
-.blog-title {
+  }
+  .blog-title {
     margin: 0 0 12px;
     font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-    font-weight: 700;
+    font-weight: 600;
     line-height: 1.4;
-}
-
-.blog-title a {
-    color: white;
-}
-
-.blog-title a:hover {
-    color: var(--accent);
-}
-
-.blog-excerpt {
+  }
+  .blog-title a { color: #fff; }
+  .blog-title a:hover { color: #8caeff; }
+  .blog-excerpt {
     max-width: 760px;
     margin: 0;
     color: #b8bdc7;
     font-size: .92rem;
     line-height: 1.8;
-}
-
-.read-link {
+  }
+  .read-link {
     display: inline-block;
     margin-top: 20px;
-    color: var(--accent);
+    color: #8caeff;
     font-size: .82rem;
     font-weight: 700;
     letter-spacing: .03em;
-}
+  }
+  .read-link:hover { color: #fff; }
+  .read-link i { margin-left: 6px; transition: transform .2s ease; }
+  .blog-post:hover .read-link i { transform: translateX(4px); }
 
-.read-link:hover {
-    color: white;
-}
-
-.read-link i {
-    margin-left: 6px;
-    transition: transform .2s ease;
-}
-
-.blog-post:hover .read-link i {
-    transform: translateX(4px);
-}
-
-/* FOOTER */
-
-footer {
-    padding: 45px 0;
+  /* Footer — shared styling with art.html */
+  footer {
+    border-top: 1px solid #292929;
+    padding: 38px 0;
     text-align: center;
-    border-top: 1px solid var(--border);
-    background: #101010;
-}
-
-footer .container {
-    width: min(var(--max-width), 90%);
-    margin: auto;
-}
-
-.footer-links {
-    margin: 18px 0;
-}
-
-.footer-links a {
+    color: #777;
+    font-size: .78rem;
+  }
+  .footer-links { margin: 15px 0; }
+  .footer-links a {
     display: inline-block;
     margin: 0 10px;
     color: #888;
-    font-size: .82rem;
-    transition: color .2s ease;
-}
+  }
+  .footer-links a:hover { color: #8caeff; }
 
-.footer-links a:hover {
-    color: var(--accent);
-}
-
-footer p {
-    margin: 15px 0;
-    color: #777;
-    font-size: .78rem;
-}
-
-/* MOBILE NAVIGATION */
-/* MOBILE */
-
-@media (max-width: 768px) {
-
-    .menu-toggle {
-        display: block;
-    }
-
+  @media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    .nav-inner { position: relative; }
     .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: #181818;
-        flex-direction: column;
-        padding: 25px;
-        gap: 20px;
-        border-bottom: 1px solid #333;
+      display: none;
+      position: absolute;
+      top: 75px;
+      left: -5.56%;
+      width: 111.12%;
+      background: #181818;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px;
+      gap: 18px;
+      border-bottom: 1px solid #333;
     }
-
-    .nav-links.active {
-        display: flex;
-    }
-
-    .digital-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .art-content {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        min-height: 500px;
-    }
-
-    section {
-        padding: 65px 0;
-    }
-
-}
-  </style>
+    .nav-links.is-open { display: flex; }
+    .hero { min-height: 390px; background-position: 58% center; }
+    .hero-content { padding: 70px 0; }
+    section { padding: 55px 0; }
+    .blog-post { padding: 26px; }
+  }
+  @media (max-width: 540px) {
+    .blog-post { padding: 22px; }
+    .footer-links a { margin: 6px 8px; }
+  }
+</style>
 </head>
 
 <body>
-  <nav class="site-nav" aria-label="Main navigation">
-<a href="index.html" class="brand">
-    RYAN BOIVIN <span>DIGITAL</span>
-</a>
-
+  <nav aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">RYAN BOIVIN <span>DIGITAL</span></a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
       <i class="fa fa-bars" aria-hidden="true"></i>
     </button>
-
     <div class="nav-links" id="primary-navigation">
       <a href="index.html">Home</a>
       <a href="index.html#digital">Digital</a>
@@ -326,7 +236,8 @@ footer p {
       <a href="blog.html" aria-current="page">Blog</a>
       <a href="index.html#contact">Contact</a>
     </div>
-  </nav>
+  </div>
+</nav>
 
   <header class="hero">
     <div class="container">
@@ -340,7 +251,7 @@ footer p {
   </header>
 
 
-  <main>
+  <main class="container blog-main">
     <section aria-labelledby="latest-writing">
       <h2 class="section-heading" id="latest-writing">Latest writing</h2>
       <p class="section-intro">Selected commentary and longer-form analysis.</p>
@@ -394,26 +305,26 @@ footer p {
 </footer>
 
   <script>
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".nav-links");
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector(".nav-links");
 
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navigation.classList.toggle("is-open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-      menuToggle.innerHTML = isOpen
-        ? '<i class="fa fa-times" aria-hidden="true"></i>'
-        : '<i class="fa fa-bars" aria-hidden="true"></i>';
-    });
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("is-open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    menuToggle.innerHTML = isOpen
+      ? '<i class="fa fa-times" aria-hidden="true"></i>'
+      : '<i class="fa fa-bars" aria-hidden="true"></i>';
+  });
 
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navigation.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
-        menuToggle.innerHTML = '<i class="fa fa-bars" aria-hidden="true"></i>';
-      });
+  navigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.innerHTML = '<i class="fa fa-bars" aria-hidden="true"></i>';
     });
-  </script>
+  });
+</script>
 </body>
 </html>
