@@ -1,724 +1,473 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Notes, analysis, and long-form writing by Ryan Boivin on politics, economics, international affairs, and systems.">
-  <link rel="icon" href="/images/favicon.ico">
-  <link rel="canonical" href="https://ryanboivin.ca/blog.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta property="og:title" content="Ryan Boivin | Blog">
-  <meta property="og:description" content="Notes, analysis, and long-form writing on politics, economics, and international affairs.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://ryanboivin.ca/images/social-share.jpg">
-  <meta property="og:url" content="https://ryanboivin.ca/blog.html">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ryan Boivin | Blog">
-  <meta name="twitter:description" content="Notes, analysis, and long-form writing on politics, economics, and international affairs.">
-  <meta name="twitter:image" content="https://ryanboivin.ca/images/social-share.jpg">
+    <title>Blog | Ryan Boivin Digital</title>
+    <meta name="description" content="Notes, analysis, and long-form writing by Ryan Boivin on politics, economics, international affairs, and systems.">
+    <meta name="author" content="Ryan Boivin">
+    <link rel="canonical" href="https://ryanboivin.ca/blog.html">
+    <link rel="icon" href="/images/favicon.ico">
 
-  <title>Blog | Ryan Boivin</title>
+    <meta property="og:title" content="Ryan Boivin | Blog">
+    <meta property="og:description" content="Notes, analysis, and long-form writing on politics, economics, and international affairs.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ryanboivin.ca/images/social-share.jpg">
+    <meta property="og:url" content="https://ryanboivin.ca/blog.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ryan Boivin | Blog">
+    <meta name="twitter:description" content="Notes, analysis, and long-form writing on politics, economics, and international affairs.">
+    <meta name="twitter:image" content="https://ryanboivin.ca/images/social-share.jpg">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <style>
     <style>
-
-/* GENERAL */
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Montserrat', sans-serif;
-    background: #121212;
-    color: #e0e0e0;
-    line-height: 1.8;
-}
-
-a {
-    color: #9bbcff;
-    text-decoration: none;
-    transition: 0.2s;
-}
-
-a:hover {
-    color: white;
-}
-
-.container {
-    width: 90%;
-    max-width: 1050px;
-    margin: auto;
-}
-
-section {
-    padding: 85px 0;
-}
-
-h1, h2, h3 {
-    font-weight: 600;
-}
-
-h2 {
-    font-size: 1.8rem;
-    margin-bottom: 15px;
-}
-
-.section-intro {
-    color: #999;
-    max-width: 700px;
-    margin-bottom: 35px;
-}
-
-.divider {
-    border: none;
-    height: 1px;
-    background: #292929;
-    margin: 20px 0;
-}
-
-/* NAVIGATION */
-
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(18,18,18,0.96);
-    border-bottom: 1px solid #292929;
-    backdrop-filter: blur(10px);
-}
-
-.nav-inner {
-    width: 90%;
-    max-width: 1100px;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    min-height: 75px;
-}
-
-.brand {
-    font-size: 1.15rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: white;
-}
-
-.brand span {
-    color: #8caeff;
-}
-
-.nav-links {
-    display: flex;
-    gap: 28px;
-    align-items: center;
-}
-
-.nav-links a {
-    color: #aaa;
-    font-size: 0.85rem;
-}
-
-.nav-links a:hover {
-    color: white;
-}
-
-.menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 1.7rem;
-    cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-    min-height: 570px;
-    display: flex;
-    align-items: center;
-    background:
-        linear-gradient(rgba(18,18,18,0.75), rgba(18,18,18,0.96)),
-        url('/images/Neon Android Overlooking the Cyberpunk City.png') center/cover;
-}
-
-.hero-content {
-    max-width: 800px;
-    padding: 100px 0;
-}
-
-.eyebrow {
-    color: #8caeff;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-size: clamp(2.8rem, 7vw, 5rem);
-    line-height: 1.15;
-    margin-bottom: 20px;
-}
-
-.hero h1 span {
-    color: #8caeff;
-}
-
-.hero-subtitle {
-    font-size: 1.25rem;
-    color: #bbb;
-    margin-bottom: 20px;
-}
-
-.hero-description {
-    color: #999;
-    max-width: 650px;
-    margin-bottom: 35px;
-}
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.button {
-    display: inline-block;
-    padding: 12px 22px;
-    border: 1px solid #555;
-    color: #ddd;
-    font-size: 0.85rem;
-    transition: 0.2s;
-}
-
-.button:hover {
-    background: #8caeff;
-    color: #121212;
-    border-color: #8caeff;
-}
-
-.button.primary {
-    background: #8caeff;
-    color: #121212;
-    border-color: #8caeff;
-}
-
-.button.primary:hover {
-    background: white;
-}
-
-/* DIGITAL SERVICES */
-
-.digital-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.digital-card {
-    background: #1b1b1b;
-    padding: 28px;
-    border: 1px solid #292929;
-    transition: 0.2s;
-}
-
-.digital-card:hover {
-    border-color: #667fae;
-    transform: translateY(-3px);
-}
-
-.digital-card h3 {
-    margin-bottom: 10px;
-    font-size: 1.1rem;
-}
-
-.digital-card p {
-    color: #999;
-    font-size: 0.9rem;
-}
-
-.card-number {
-    color: #8caeff;
-    font-size: 0.8rem;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-}
-
-/* ABOUT */
-
-.about-content {
-    max-width: 800px;
-    color: #aaa;
-}
-
-.about-content p {
-    margin-bottom: 18px;
-}
-
-/* RESEARCH */
-
-.research-card {
-    background: #1b1b1b;
-    padding: 24px;
-    margin-bottom: 16px;
-    border-left: 3px solid #667fae;
-}
-
-.pub-type {
-    color: #8caeff;
-    text-transform: uppercase;
-    font-size: 0.75rem;
-    letter-spacing: 2px;
-    margin-bottom: 8px;
-}
-
-.pub-title {
-    font-size: 1.1rem;
-    margin-bottom: 8px;
-}
-
-.pub-title a {
-    color: #e0e0e0;
-}
-
-.pub-title a:hover {
-    color: #8caeff;
-}
-
-.pub-desc {
-    color: #999;
-    font-size: 0.9rem;
-}
-
-/* ART */
-
-.art-section {
-    background: #191919;
-}
-
-.art-content {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 40px;
-    align-items: center;
-}
-
-.art-image {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    border: 1px solid #333;
-}
-
-.art-text p {
-    color: #999;
-    margin-bottom: 25px;
-}
-
-/* CONTACT */
-
-.contact-content {
-    max-width: 650px;
-}
-
-form input,
-form textarea {
-    width: 100%;
-    padding: 15px;
-    margin-bottom: 15px;
-    background: #1e1e1e;
-    color: white;
-    border: 1px solid #333;
-    font-family: inherit;
-}
-
-form textarea {
-    min-height: 150px;
-    resize: vertical;
-}
-
-form input:focus,
-form textarea:focus {
-    outline: none;
-    border-color: #8caeff;
-}
-
-form button {
-    cursor: pointer;
-    font-family: inherit;
-}
-
-/* FOOTER */
-
-footer {
-    border-top: 1px solid #292929;
-    padding: 45px 0;
-    text-align: center;
-}
-
-.footer-brand {
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: white;
-    margin-bottom: 10px;
-}
-
-.footer-links {
-    margin: 20px 0;
-}
-
-.footer-links a {
-    display: inline-block;
-    margin: 0 10px;
-    color: #888;
-    font-size: 0.85rem;
-}
-
-footer p {
-    color: #666;
-    font-size: 0.8rem;
-}
-
-/* MOBILE */
-
-@media (max-width: 768px) {
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: #181818;
-        flex-direction: column;
-        padding: 25px;
-        gap: 20px;
-        border-bottom: 1px solid #333;
-    }
-
-    .nav-links.active {
-        display: flex;
-    }
-
-    .digital-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .art-content {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        min-height: 500px;
-    }
-
-    section {
-        padding: 65px 0;
-    }
-
-}
-
-</style>
-
-    .hero {
-      position: relative;
-      display: flex;
-      align-items: center;
-      min-height: 330px;
-      overflow: hidden;
-      background:
-        linear-gradient(90deg, rgba(12,14,19,.94), rgba(12,14,19,.66)),
-        url("/images/Neon Android Overlooking the Cyberpunk City.png") center 43% / cover no-repeat;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-inner {
-      width: min(var(--max-width), 90%);
-      margin: 0 auto;
-      padding: 76px 0 82px;
-    }
-
-    .eyebrow {
-      margin: 0 0 12px;
-      color: var(--accent);
-      font-size: .76rem;
-      font-weight: 700;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 0;
-      color: #fff;
-      font-size: clamp(2.8rem, 7vw, 5rem);
-      font-weight: 800;
-      letter-spacing: -.055em;
-      line-height: 1.08;
-    }
-
-    .hero-subtitle {
-      max-width: 620px;
-      margin: 20px 0 0;
-      color: #d0d4dd;
-      font-size: clamp(1rem, 2vw, 1.15rem);
-    }
-
-    main {
-      width: min(900px, 88%);
-      margin: 0 auto;
-      padding: 66px 0 90px;
-    }
-
-    .section-heading {
-      margin: 0 0 10px;
-      font-size: clamp(1.55rem, 3vw, 2rem);
-      font-weight: 700;
-      letter-spacing: -.035em;
-    }
-
-    .section-intro {
-      margin: 0 0 32px;
-      color: var(--muted);
-    }
-
-    .blog-list {
-      display: grid;
-      gap: 18px;
-    }
-
-    .blog-post {
-      position: relative;
-      padding: 28px 30px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      transition: transform .2s ease, border-color .2s ease, background .2s ease;
-    }
-
-    .blog-post:hover {
-      transform: translateY(-3px);
-      background: var(--surface-hover);
-      border-color: rgba(140,174,255,.45);
-    }
-
-    .blog-meta {
-      margin-bottom: 9px;
-      color: var(--muted);
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .07em;
-      text-transform: uppercase;
-    }
-
-    .blog-title {
-      margin: 0 0 10px;
-      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-      font-weight: 700;
-      line-height: 1.35;
-    }
-
-    .blog-title a { color: var(--text); }
-    .blog-title a:hover { color: var(--accent); }
-
-    .blog-excerpt {
-      max-width: 760px;
-      margin: 0;
-      color: #b8bdc7;
-      font-size: .96rem;
-    }
-
-    .read-link {
-      display: inline-block;
-      margin-top: 17px;
-      color: var(--accent);
-      font-size: .85rem;
-      font-weight: 700;
-    }
-
-    .read-link i { margin-left: 5px; }
-
-    footer {
-      padding: 34px 20px 26px;
-      border-top: 1px solid var(--border);
-      text-align: center;
-    }
-
-    .social-links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin-bottom: 22px;
-    }
-
-    .social-links a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 38px;
-      height: 38px;
-      opacity: .78;
-      transition: transform .2s ease, opacity .2s ease;
-    }
-
-    .social-links a:hover {
-      transform: translateY(-3px);
-      opacity: 1;
-    }
-
-    .social-links img {
-      display: block;
-      width: 30px;
-      height: 30px;
-      object-fit: contain;
-    }
-
-    .copyright {
-      margin: 0;
-      color: #858b96;
-      font-size: .8rem;
-    }
-
-    @media (max-width: 760px) {
-      .site-nav {
-        min-height: 66px;
-        padding: 0 5%;
-        flex-wrap: wrap;
-      }
-
-      .brand { font-size: .78rem; }
-      .menu-toggle { display: inline-flex; }
-
-      .nav-links {
-        display: none;
-        flex: 0 0 100%;
-        align-items: stretch;
-        flex-direction: column;
-        gap: 0;
-        padding: 0 0 14px;
-      }
-
-      .nav-links.is-open { display: flex; }
-
-      .nav-links a {
-        padding: 11px 4px;
-        border-top: 1px solid rgba(255,255,255,.06);
-      }
-
-      .hero { min-height: 270px; }
-      .hero-inner { padding: 62px 0; }
-      main { padding: 48px 0 66px; }
-      .blog-post { padding: 23px 21px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after {
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-      }
-    }
-  </style>
+        /* GENERAL */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #121212;
+            color: #e0e0e0;
+            line-height: 1.8;
+        }
+
+        a {
+            color: #9bbcff;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        /* NAVIGATION — matched to the home page */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(18, 18, 18, 0.96);
+            border-bottom: 1px solid #292929;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-inner {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 75px;
+        }
+
+        .brand {
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: white;
+        }
+
+        .brand span {
+            color: #8caeff;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #aaa;
+            font-size: 0.85rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links a[aria-current="page"] {
+            color: white;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.7rem;
+            cursor: pointer;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 330px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(rgba(18, 18, 18, 0.75), rgba(18, 18, 18, 0.96)),
+                url('/images/Neon Android Overlooking the Cyberpunk City.png') center 43% / cover no-repeat;
+            border-bottom: 1px solid #292929;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 76px 0 82px;
+        }
+
+        .eyebrow {
+            color: #8caeff;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            color: #fff;
+            font-size: clamp(2.8rem, 7vw, 5rem);
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .hero-subtitle {
+            max-width: 650px;
+            color: #bbb;
+            font-size: 1.15rem;
+        }
+
+        /* BLOG CONTENT */
+        main {
+            width: 90%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 66px 0 90px;
+        }
+
+        .section-heading {
+            margin-bottom: 10px;
+            font-size: clamp(1.55rem, 3vw, 2rem);
+            font-weight: 600;
+        }
+
+        .section-intro {
+            color: #999;
+            margin-bottom: 32px;
+        }
+
+        .blog-list {
+            display: grid;
+            gap: 18px;
+        }
+
+        .blog-post {
+            padding: 28px 30px;
+            background: #1b1b1b;
+            border: 1px solid #292929;
+            border-left: 3px solid #667fae;
+            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-3px);
+            background: #202020;
+            border-color: rgba(140, 174, 255, 0.45);
+        }
+
+        .blog-meta {
+            margin-bottom: 9px;
+            color: #999;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+        }
+
+        .blog-title {
+            margin-bottom: 10px;
+            font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .blog-title a {
+            color: #e0e0e0;
+        }
+
+        .blog-title a:hover {
+            color: #8caeff;
+        }
+
+        .blog-excerpt {
+            max-width: 760px;
+            color: #b8bdc7;
+            font-size: 0.96rem;
+        }
+
+        .read-link {
+            display: inline-block;
+            margin-top: 17px;
+            color: #8caeff;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .read-link:hover {
+            color: white;
+        }
+
+        /* FOOTER — matched to the home page */
+        footer {
+            border-top: 1px solid #292929;
+            padding: 45px 0;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            margin: 20px 0;
+        }
+
+        .footer-links a {
+            display: inline-block;
+            margin: 0 10px;
+            color: #888;
+            font-size: 0.85rem;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 0.8rem;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-inner {
+                position: relative;
+                flex-wrap: wrap;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: -5.56%;
+                width: 111.12%;
+                background: #181818;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 25px 5%;
+                gap: 20px;
+                border-bottom: 1px solid #333;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero {
+                min-height: 270px;
+            }
+
+            .hero-content {
+                padding: 62px 0;
+            }
+
+            main {
+                padding: 48px 0 66px;
+            }
+
+            .blog-post {
+                padding: 23px 21px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
+        }
+    </style>
 </head>
 
 <body>
-  <nav class="site-nav" aria-label="Main navigation">
-    <a class="brand" href="index.html">RYAN BOIVIN DIGITAL</a>
 
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
-      <i class="fa fa-bars" aria-hidden="true"></i>
-    </button>
+    <!-- NAVIGATION -->
+    <nav aria-label="Main navigation">
+        <div class="nav-inner">
 
-    <div class="nav-links" id="primary-navigation">
-      <a href="index.html">Home</a>
-      <a href="index.html#digital">Digital</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#research">Research</a>
-      <a href="art.html">Art</a>
-      <a href="blog.html" aria-current="page">Blog</a>
-      <a href="index.html#contact">Contact</a>
-    </div>
-  </nav>
+            <a href="index.html" class="brand">
+                RYAN BOIVIN <span>DIGITAL</span>
+            </a>
 
-  <header class="hero">
-    <div class="hero-inner">
-      <p class="eyebrow">Ideas · Analysis · Perspective</p>
-      <h1>Blog</h1>
-      <p class="hero-subtitle">Notes, analysis, and long-form writing on politics, economics, international affairs, and the forces shaping public life.</p>
-    </div>
-  </header>
+            <button class="menu-toggle" type="button"
+                    onclick="toggleMenu()"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
 
-  <main>
-    <section aria-labelledby="latest-writing">
-      <h2 class="section-heading" id="latest-writing">Latest writing</h2>
-      <p class="section-intro">Selected commentary and longer-form analysis.</p>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#digital">Digital</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#research">Research</a>
+                <a href="art.html">Art</a>
+                <a href="blog.html" aria-current="page">Blog</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
 
-      <div class="blog-list">
-        <article class="blog-post">
-          <div class="blog-meta">February 2026 <span aria-hidden="true">·</span> International Trade</div>
-          <h3 class="blog-title">
-            <a href="/blog/the-future-of-canada-us-relations.html">The Future of Canada-U.S. Relations</a>
-          </h3>
-          <p class="blog-excerpt">An analysis of the structural, economic, and political forces shaping the future of Canada–U.S. relations in a period of strategic realignment.</p>
-          <a class="read-link" href="/blog/the-future-of-canada-us-relations.html">Read article <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
-        </article>
+        </div>
+    </nav>
 
-        <!-- Add future blog-post articles here using the same article structure. -->
-      </div>
-    </section>
-  </main>
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="eyebrow">Ideas · Analysis · Perspective</div>
+                <h1>Blog</h1>
+                <p class="hero-subtitle">
+                    Notes, analysis, and long-form writing on politics,
+                    economics, international affairs, and the forces
+                    shaping public life.
+                </p>
+            </div>
+        </div>
+    </header>
 
-  <footer>
-    <div class="social-links" aria-label="Social media links">
-      <a href="mailto:boivinryan1@gmail.com" aria-label="Email Ryan"><img src="icons/email.png" alt=""></a>
-      <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="icons/facebook.png" alt=""></a>
-      <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="icons/instagram.png" alt=""></a>
-      <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="icons/linkedin.png" alt=""></a>
-      <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="icons/x.png" alt=""></a>
-      <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="icons/youtube.png" alt=""></a>
-    </div>
-    <p class="copyright">&copy; 2026 Ryan Boivin</p>
-  </footer>
+    <!-- LATEST WRITING -->
+    <main>
+        <section aria-labelledby="latest-writing">
+            <h2 class="section-heading" id="latest-writing">Latest Writing</h2>
+            <p class="section-intro">
+                Selected commentary and longer-form analysis.
+            </p>
 
-  <script>
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".nav-links");
+            <div class="blog-list">
 
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navigation.classList.toggle("is-open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-      menuToggle.innerHTML = isOpen
-        ? '<i class="fa fa-times" aria-hidden="true"></i>'
-        : '<i class="fa fa-bars" aria-hidden="true"></i>';
-    });
+                <article class="blog-post">
+                    <div class="blog-meta">
+                        February 2026 <span aria-hidden="true">·</span> International Trade
+                    </div>
 
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navigation.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
-        menuToggle.innerHTML = '<i class="fa fa-bars" aria-hidden="true"></i>';
-      });
-    });
-  </script>
+                    <h3 class="blog-title">
+                        <a href="/blog/the-future-of-canada-us-relations.html">
+                            The Future of Canada-U.S. Relations
+                        </a>
+                    </h3>
+
+                    <p class="blog-excerpt">
+                        An analysis of the structural, economic, and political
+                        forces shaping the future of Canada–U.S. relations in
+                        a period of strategic realignment.
+                    </p>
+
+                    <a class="read-link" href="/blog/the-future-of-canada-us-relations.html">
+                        Read Article →
+                    </a>
+                </article>
+
+                <!-- Add future blog posts here using the same article structure. -->
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER — same structure and wording as the home page -->
+    <footer>
+        <div class="container">
+
+            <div class="footer-brand">
+                RYAN BOIVIN DIGITAL
+            </div>
+
+            <p>
+                Technology. Systems. Research. Creativity.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#digital">Digital</a>
+                <a href="index.html#research">Research</a>
+                <a href="art.html">Art</a>
+                <a href="blog.html">Blog</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+
+            <p>
+                &copy; 2026 Ryan Boivin. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById("navLinks");
+            const menuButton = document.querySelector(".menu-toggle");
+            const isOpen = navLinks.classList.toggle("active");
+
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+            menuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation" : "Open navigation"
+            );
+            menuButton.textContent = isOpen ? "×" : "☰";
+        }
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", () => {
+                const navLinks = document.getElementById("navLinks");
+                const menuButton = document.querySelector(".menu-toggle");
+
+                navLinks.classList.remove("active");
+                menuButton.setAttribute("aria-expanded", "false");
+                menuButton.setAttribute("aria-label", "Open navigation");
+                menuButton.textContent = "☰";
+            });
+        });
+    </script>
+
 </body>
 </html>
