@@ -262,102 +262,47 @@ footer p {
 }
 
 /* MOBILE NAVIGATION */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
-    .site-nav {
-        min-height: 70px;
-        padding: 0 5%;
-        flex-wrap: wrap;
-    }
-
-    .brand {
-        font-size: .9rem;
-    }
-
     .menu-toggle {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
+        display: block;
     }
 
     .nav-links {
         display: none;
-        flex: 0 0 100%;
-        align-items: stretch;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #181818;
         flex-direction: column;
-        gap: 0;
-        padding: 0 0 15px;
+        padding: 25px;
+        gap: 20px;
+        border-bottom: 1px solid #333;
     }
 
-    .nav-links.is-open {
+    .nav-links.active {
         display: flex;
     }
 
-    .nav-links a {
-        padding: 12px 4px;
-        border-top: 1px solid rgba(255,255,255,.06);
-    }
-.hero {
-    min-height: 390px;
-    background-position: 58% center;
-}
-
-.hero-content {
-    padding: 70px 0;
-}
-
-    main {
-        padding: 55px 0 70px;
+    .digital-grid {
+        grid-template-columns: 1fr;
     }
 
-    .blog-post {
-        padding: 25px;
+    .art-content {
+        grid-template-columns: 1fr;
     }
-
-    .footer-links a {
-        margin: 7px 9px;
-    }
-}
-
-/* SMALL MOBILE */
-
-@media (max-width: 540px) {
 
     .hero {
-        min-height: 280px;
+        min-height: 500px;
     }
 
-    h1 {
-        font-size: 2.65rem;
+    section {
+        padding: 65px 0;
     }
 
-    .hero p {
-        font-size: .9rem;
-    }
-
-    .blog-post {
-        padding: 22px;
-    }
-
-    .blog-excerpt {
-        font-size: .88rem;
-    }
-}
-
-/* ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-    }
 }
   </style>
 </head>
