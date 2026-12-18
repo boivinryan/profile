@@ -25,60 +25,68 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
   <style>
-    :root {
-      --background: #121212;
-      --surface: #1b1b1b;
-      --surface-hover: #222831;
-      --text: #e0e0e0;
-      --muted: #a8adb7;
-      --accent: #8caeff;
-      --border: #2b2f36;
-      --max-width: 1120px;
-    }
+    <style>
 
-    * { box-sizing: border-box; }
+/* GENERAL */
 
-    html { scroll-behavior: smooth; }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family: "Montserrat", sans-serif;
-      line-height: 1.7;
-    }
+html {
+    scroll-behavior: smooth;
+}
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      transition: color .2s ease, opacity .2s ease;
-    }
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #121212;
+    color: #e0e0e0;
+    line-height: 1.8;
+}
 
-    a:hover { color: #c7d8ff; }
+a {
+    color: #9bbcff;
+    text-decoration: none;
+    transition: 0.2s;
+}
 
-    .site-nav {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      min-height: 72px;
-      padding: 0 max(5vw, calc((100vw - var(--max-width)) / 2));
-      background: rgba(18, 18, 18, .94);
-      border-bottom: 1px solid rgba(255,255,255,.07);
-      backdrop-filter: blur(14px);
-    }
+a:hover {
+    color: white;
+}
 
-    .brand {
-      color: var(--text);
-      font-size: .9rem;
-      font-weight: 800;
-      letter-spacing: .12em;
-      white-space: nowrap;
-    }
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
 
+section {
+    padding: 85px 0;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    color: #999;
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.divider {
+    border: none;
+    height: 1px;
+    background: #292929;
+    margin: 20px 0;
+}
 
 /* NAVIGATION */
 
@@ -136,6 +144,299 @@ nav {
     cursor: pointer;
 }
 
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(18,18,18,0.75), rgba(18,18,18,0.96)),
+        url('/images/Neon Android Overlooking the Cyberpunk City.png') center/cover;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: #8caeff;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 7vw, 5rem);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #8caeff;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #999;
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #555;
+    color: #ddd;
+    font-size: 0.85rem;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #8caeff;
+    color: #121212;
+    border-color: #8caeff;
+}
+
+.button.primary {
+    background: #8caeff;
+    color: #121212;
+    border-color: #8caeff;
+}
+
+.button.primary:hover {
+    background: white;
+}
+
+/* DIGITAL SERVICES */
+
+.digital-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.digital-card {
+    background: #1b1b1b;
+    padding: 28px;
+    border: 1px solid #292929;
+    transition: 0.2s;
+}
+
+.digital-card:hover {
+    border-color: #667fae;
+    transform: translateY(-3px);
+}
+
+.digital-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.digital-card p {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.card-number {
+    color: #8caeff;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* ABOUT */
+
+.about-content {
+    max-width: 800px;
+    color: #aaa;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+}
+
+/* RESEARCH */
+
+.research-card {
+    background: #1b1b1b;
+    padding: 24px;
+    margin-bottom: 16px;
+    border-left: 3px solid #667fae;
+}
+
+.pub-type {
+    color: #8caeff;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.pub-title {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.pub-title a {
+    color: #e0e0e0;
+}
+
+.pub-title a:hover {
+    color: #8caeff;
+}
+
+.pub-desc {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* ART */
+
+.art-section {
+    background: #191919;
+}
+
+.art-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.art-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border: 1px solid #333;
+}
+
+.art-text p {
+    color: #999;
+    margin-bottom: 25px;
+}
+
+/* CONTACT */
+
+.contact-content {
+    max-width: 650px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #1e1e1e;
+    color: white;
+    border: 1px solid #333;
+    font-family: inherit;
+}
+
+form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #8caeff;
+}
+
+form button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #292929;
+    padding: 45px 0;
+    text-align: center;
+}
+
+.footer-brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    display: inline-block;
+    margin: 0 10px;
+    color: #888;
+    font-size: 0.85rem;
+}
+
+footer p {
+    color: #666;
+    font-size: 0.8rem;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #181818;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        border-bottom: 1px solid #333;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .digital-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .art-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+}
+
+</style>
 
     .hero {
       position: relative;
