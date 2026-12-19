@@ -1,0 +1,25 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Main Website -->
+    <url>
+        <loc>https://ryanboivin.ca/</loc>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Art Portfolio -->
+    <url>
+        <loc>https://ryanboivin.ca/art.html</loc>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog -->
+    <url>
+        <loc>https://ryanboivin.ca/blog.html</loc>
+        <priority>0.8</priority>
+    </url>
+
+</urlset>
+
+
