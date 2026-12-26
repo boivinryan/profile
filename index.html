@@ -25,6 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+```html
 
 <style>
 
@@ -908,7 +909,84 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
 });
 
+<!-- Structured Data: Person, Organization & Website -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ryanboivin.ca/#person",
+      "name": "Ryan Michael Boivin",
+      "alternateName": "Ryan Boivin",
+      "url": "https://ryanboivin.ca/",
+      "jobTitle": [
+        "Digital Strategist",
+        "Technical Creative",
+        "Web Developer",
+        "B2B Growth & Business Development Professional"
+      ],
+      "description": "Saskatoon-based digital strategist and technical creative with experience spanning B2B SaaS, digital marketing, business development, web development, technical SEO, analytics, and digital operations. Combines strategic thinking with hands-on technical execution to build digital experiences, improve business processes, and support organizational growth.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Saskatoon",
+        "addressRegion": "Saskatchewan",
+        "addressCountry": "CA"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Toronto",
+        "sameAs": "https://www.utoronto.ca/"
+      },
+      "worksFor": {
+        "@id": "https://ryanboivin.ca/#organization"
+      },
+      "knowsAbout": [
+        "Digital Strategy",
+        "B2B SaaS",
+        "Digital Marketing",
+        "Business Development",
+        "UX/UI Design",
+        "Front-End Web Development",
+        "HTML and CSS",
+        "Technical SEO",
+        "Search Engine Optimization",
+        "Conversion Rate Optimization",
+        "Content Strategy",
+        "Web Analytics",
+        "Client Operations",
+        "Digital Operations",
+        "AI-Assisted Workflows"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/ryanboivin/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ryanboivin.ca/#organization",
+      "name": "Ryan Boivin Digital",
+      "url": "https://ryanboivin.ca/",
+      "founder": {
+        "@id": "https://ryanboivin.ca/#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ryanboivin.ca/#website",
+      "url": "https://ryanboivin.ca/",
+      "name": "Ryan Boivin Digital",
+      "alternateName": "Ryan Michael Boivin — Portfolio & Digital Strategy",
+      "description": "Professional portfolio and digital strategy platform covering technology, business, economics, digital marketing, and analytical research.",
+      "publisher": {
+        "@id": "https://ryanboivin.ca/#organization"
+      },
+      "inLanguage": "en-CA"
+    }
+  ]
+}
 </script>
+
 
 </body>
 </html>
