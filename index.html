@@ -532,18 +532,18 @@ footer p {
 
         </button>
 
-        <div class="nav-links" id="primary-navigation">
+       <div class="nav-links" id="primary-navigation">
 
-            <a href="index.html" aria-current="page">Home</a>
-            <a href="index.html#digital">Digital</a>
-            <a href="index.html#about">About</a>
-            <a href="index.html#research">Research</a>
-            <a href="projects.html">Projects</a>
-            <a href="art.html">Art</a>
-            <a href="blog.html">Blog</a>
-            <a href="index.html#contact">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="index.html#digital">Digital</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#research">Research</a>
+    <a href="projects.html">Projects</a>
+    <a href="art.html">Art</a>
+    <a href="blog.html">Blog</a>
+    <a href="index.html#contact">Contact</a>
 
-        </div>
+</div>
 
     </div>
 
@@ -1115,7 +1115,27 @@ navigation.querySelectorAll("a").forEach((link) => {
 });
 
 </script>
+<script>
 
+document.addEventListener("DOMContentLoaded", function () {
+
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+    const navLinks = document.querySelectorAll(".nav-links a");
+
+    navLinks.forEach(link => {
+
+        const linkPage = link.getAttribute("href").split("#")[0];
+
+        if (linkPage === currentPage) {
+            link.setAttribute("aria-current", "page");
+        }
+
+    });
+
+});
+
+</script>
 
 <!-- STRUCTURED DATA: PERSON, ORGANIZATION & WEBSITE -->
 
