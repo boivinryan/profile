@@ -239,7 +239,22 @@ nav {
     letter-spacing: 2px;
     margin-bottom: 12px;
 }
+.digital-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
 
+.digital-card:hover {
+    border-color: #8caeff;
+    transform: translateY(-3px);
+}
+
+.digital-card:focus-visible {
+    outline: 2px solid #8caeff;
+    outline-offset: 4px;
+}
 /* ABOUT */
 .about-content {
     max-width: 800px;
@@ -501,46 +516,48 @@ footer p {
             workflows, organizing information and making technology
             useful.
         </p>
+<div class="digital-grid">
 
-        <div class="digital-grid">
-            <div class="digital-card">
-                <div class="card-number">01</div>
-                <h3>Digital Operations</h3>
-                <p>
-                    Digital workflows, operational coordination,
-                    process improvement and technology-enabled
-                    organizational support.
-                </p>
-            </div>
+    <a href="projects.html#ryan-boivin-digital" class="digital-card">
+        <div class="card-number">01</div>
+        <h3>Digital Operations</h3>
+        <p>
+            Digital workflows, operational coordination,
+            process improvement and technology-enabled
+            organizational support.
+        </p>
+    </a>
 
-            <div class="digital-card">
-                <div class="card-number">02</div>
-                <h3>Web Development</h3>
-                <p>
-                    Website development, HTML, CSS, JavaScript,
-                    content management and practical web solutions.
-                </p>
-            </div>
+    <a href="projects.html#chris-place" class="digital-card">
+        <div class="card-number">02</div>
+        <h3>Web Development</h3>
+        <p>
+            Website development, HTML, CSS, JavaScript,
+            content management and practical web solutions.
+        </p>
+    </a>
 
-            <div class="digital-card">
-                <div class="card-number">03</div>
-                <h3>Systems &amp; AI</h3>
-                <p>
-                    Exploring AI-assisted workflows, API integration,
-                    prompt engineering and technology-driven
-                    process automation.
-                </p>
-            </div>
+    <a href="projects.html#ai-integration" class="digital-card">
+        <div class="card-number">03</div>
+        <h3>Systems & AI</h3>
+        <p>
+            Exploring AI-assisted workflows, API integration,
+            prompt engineering and technology-driven
+            process automation.
+        </p>
+    </a>
 
-            <div class="digital-card">
-                <div class="card-number">04</div>
-                <h3>Data &amp; Analysis</h3>
-                <p>
-                    Information organization, data tracking,
-                    reporting, performance indicators and
-                    analytical problem-solving.
-                </p>
-            </div>
+    <a href="projects.html#kyle-diotte" class="digital-card">
+        <div class="card-number">04</div>
+        <h3>Data & Analysis</h3>
+        <p>
+            Information organization, data tracking,
+            reporting, performance indicators and
+            analytical problem-solving.
+        </p>
+    </a>
+
+</div>
         </div>
     </div>
 </section>
