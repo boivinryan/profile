@@ -17,6 +17,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</button>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -123,22 +126,25 @@
   </style>
 </head>
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a href="index.html" class="brand">RYAN BOIVIN <span>DIGITAL</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="index.html">Home</a>
-        <a href="index.html#digital">Digital</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#research">Research</a>
-        <a href="projects.html">Projects</a>
-        <a href="art.html" aria-current="page">Art</a>
-        <a href="blog.html">Blog</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
+  <nav aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">RYAN BOIVIN <span>DIGITAL</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+      <i class="fa fa-bars" aria-hidden="true"></i>
+    </button>
+    <div class="nav-links" id="primary-navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#digital">Digital</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#research">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="art.html">Art</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+      <a href="index.html#contact">Contact</a>
     </div>
-  </nav>
+  </div>
+</nav>
+
 
   <header class="hero">
     <div class="container">
