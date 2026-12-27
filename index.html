@@ -103,11 +103,10 @@ nav {
 .brand span {
     color: #8caeff;
 }
-
 .nav-links {
-    display: flex;
-    gap: 28px;
-    align-items: center;
+  display: flex;
+  align-items: center;
+  gap: 28px;
 }
 
 .nav-links a {
@@ -119,13 +118,14 @@ nav {
     color: white;
 }
 
-.menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 1.7rem;
-    cursor: pointer;
+    .menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 1.7rem;
+  cursor: pointer;
+  line-height: 1;
 }
 
 /* HERO */
@@ -806,14 +806,36 @@ footer p {
 </footer>
 
 <script>
-function toggleMenu() {
-    document.getElementById("navLinks").classList.toggle("active");
-}
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".nav-links");
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", function() {
-        document.getElementById("navLinks").classList.remove("active");
-    });
+menuToggle.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("is-open");
+
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation" : "Open navigation"
+  );
+
+  menuToggle.innerHTML = isOpen
+    ? '<i class="fa fa-times" aria-hidden="true"></i>'
+    : '<i class="fa fa-bars" aria-hidden="true"></i>';
+});
+
+navigation.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+
+    navigation.classList.remove("is-open");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+
+    menuToggle.innerHTML =
+      '<i class="fa fa-bars" aria-hidden="true"></i>';
+
+  });
 });
 </script>
 
