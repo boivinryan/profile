@@ -3,141 +3,591 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Projects | Ryan Boivin</title>
+
   <meta name="description" content="Selected web development, digital strategy, technical development and research projects by Ryan Boivin, including completed client work and projects in development.">
   <meta name="author" content="Ryan Boivin">
+
   <link rel="canonical" href="https://ryanboivin.ca/projects.html">
+
+  <!-- Open Graph -->
   <meta property="og:title" content="Projects | Ryan Boivin">
   <meta property="og:description" content="Web development, digital strategy, AI/API experimentation and ongoing projects by Ryan Boivin.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ryanboivin.ca/projects.html">
+  <meta property="og:site_name" content="Ryan Boivin Digital">
   <meta property="og:image" content="https://ryanboivin.ca/images/Neon%20Android%20Overlooking%20the%20Cyberpunk%20City.png">
+
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects | Ryan Boivin">
+  <meta name="twitter:description" content="Selected client work, digital development, AI/API integration and independent projects by Ryan Boivin.">
+  <meta name="twitter:image" content="https://ryanboivin.ca/images/Neon%20Android%20Overlooking%20the%20Cyberpunk%20City.png">
+
+  <!-- Favicon -->
   <link rel="icon" href="/images/favicon.ico">
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Montserrat', sans-serif; background: #121212; color: #e0e0e0; line-height: 1.8; }
-    a { color: #9bbcff; text-decoration: none; transition: .2s; }
-    a:hover { color: #fff; }
-    .container { width: 90%; max-width: 1100px; margin: auto; }
+
+    /* GENERAL */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #121212;
+      color: #e0e0e0;
+      line-height: 1.8;
+    }
+
+    a {
+      color: #9bbcff;
+      text-decoration: none;
+      transition: .2s;
+    }
+
+    a:hover {
+      color: #fff;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid #8caeff;
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+
+    /* NAVIGATION */
 
     nav {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(18,18,18,0.96); border-bottom: 1px solid #292929;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(18,18,18,0.96);
+      border-bottom: 1px solid #292929;
       backdrop-filter: blur(10px);
     }
+
     .nav-inner {
-      width: 90%; max-width: 1100px; margin: auto; display: flex;
-      justify-content: space-between; align-items: center; min-height: 75px;
+      position: relative;
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 75px;
     }
-    .brand { font-size: 1.15rem; font-weight: 700; letter-spacing: 1px; color: white; }
-    .brand span { color: #8caeff; }
-    .nav-links { display: flex; gap: 28px; align-items: center; }
-    .nav-links a { color: #aaa; font-size: .85rem; }
-    .nav-links a:hover { color: white; }
-    .menu-toggle { display: none; border: 0; background: none; color: white; font-size: 1.7rem; cursor: pointer; }
+
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: white;
+    }
+
+    .brand span {
+      color: #8caeff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #aaa;
+      font-size: .85rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] {
+      color: white;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: none;
+      color: white;
+      font-size: 1.7rem;
+      cursor: pointer;
+      padding: 5px;
+    }
+
+
+    /* HERO */
 
     .hero {
-      min-height: 440px; display: flex; align-items: center; position: relative; overflow: hidden;
-      background: linear-gradient(90deg, rgba(18,18,18,.96), rgba(18,18,18,.72) 55%, rgba(18,18,18,.42)),
-      linear-gradient(rgba(18,18,18,.15), rgba(18,18,18,.45)),
-      url('/images/Neon Android Overlooking the Cyberpunk City.png') center 42%/cover;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(18,18,18,.96),
+          rgba(18,18,18,.72) 55%,
+          rgba(18,18,18,.42)
+        ),
+        linear-gradient(
+          rgba(18,18,18,.15),
+          rgba(18,18,18,.45)
+        ),
+        url('/images/Neon%20Android%20Overlooking%20the%20Cyberpunk%20City.png')
+        center 42% / cover;
+
       border-bottom: 1px solid #292929;
     }
-    .hero-content { padding: 90px 0; max-width: 760px; }
-    .eyebrow { color: #8caeff; font-size: .76rem; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 18px; }
-    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.12; font-weight: 600; margin-bottom: 18px; }
-    h1 span { color: #8caeff; }
-    .hero p { color: #bbb; max-width: 680px; }
-    .hero .subline { color: #8caeff; font-size: .85rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
 
-    section { padding: 75px 0; }
-    .section-heading { font-size: 1.65rem; font-weight: 600; margin-bottom: 12px; }
-    .section-intro { color: #999; max-width: 790px; margin-bottom: 30px; font-size: .92rem; }
-    .divider { border: 0; height: 1px; background: #292929; }
+    .hero-content {
+      padding: 90px 0;
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: #8caeff;
+      font-size: .76rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.12;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      color: #8caeff;
+    }
+
+    .hero p {
+      color: #bbb;
+      max-width: 680px;
+    }
+
+    .hero .subline {
+      color: #8caeff;
+      font-size: .85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+
+    /* SECTIONS */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      font-size: 1.65rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      color: #999;
+      max-width: 790px;
+      margin-bottom: 30px;
+      font-size: .92rem;
+    }
+
+    .divider {
+      border: 0;
+      height: 1px;
+      background: #292929;
+    }
+
+
+    /* OVERVIEW PANEL */
+
     .artist-panel {
-      display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center;
-      background: #1b1b1b; border: 1px solid #292929; padding: 32px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: center;
+      background: #1b1b1b;
+      border: 1px solid #292929;
+      padding: 32px;
     }
-    .about-text { color: #aaa; max-width: 780px; font-size: .9rem; }
-    .about-text p + p { margin-top: 14px; }
-    .signature { width: 170px; max-width: 100%; filter: contrast(1.08); opacity: .9; }
-    .proposal-row { margin-top: 25px; display: flex; flex-wrap: wrap; gap: 12px; }
-    .button { display: inline-block; padding: 11px 19px; border: 1px solid #555; color: #ddd; font-size: .82rem; }
-    .button.primary { background: #8caeff; border-color: #8caeff; color: #121212; font-weight: 600; }
-    .button:hover { background: white; border-color: white; color: #121212; }
 
-    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+    .about-text {
+      color: #aaa;
+      max-width: 780px;
+      font-size: .9rem;
+    }
+
+    .about-text p + p {
+      margin-top: 14px;
+    }
+
+    .signature {
+      width: 170px;
+      max-width: 100%;
+      filter: contrast(1.08);
+      opacity: .9;
+    }
+
+    .proposal-row {
+      margin-top: 25px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 19px;
+      border: 1px solid #555;
+      color: #ddd;
+      font-size: .82rem;
+    }
+
+    .button.primary {
+      background: #8caeff;
+      border-color: #8caeff;
+      color: #121212;
+      font-weight: 600;
+    }
+
+    .button:hover {
+      background: white;
+      border-color: white;
+      color: #121212;
+    }
+
+
+    /* PROJECT GALLERY */
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
     .artwork {
-      background: #1b1b1b; border: 1px solid #292929; overflow: hidden; display: flex;
-      flex-direction: column; min-width: 0; transition: transform .25s, border-color .25s;
+      background: #1b1b1b;
+      border: 1px solid #292929;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      transition: transform .25s, border-color .25s;
     }
-    .artwork:hover { transform: translateY(-4px); border-color: #667fae; }
+
+    .artwork:hover {
+      transform: translateY(-4px);
+      border-color: #667fae;
+    }
+
     .artwork-image-container {
-      width: 100%; height: 250px; background: #15191e; display: flex;
-      align-items: center; justify-content: center; overflow: hidden;
+      width: 100%;
+      height: 250px;
+      background: #15191e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
     }
-    .artwork-image { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .artwork-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+
+    /* PROJECT PLACEHOLDERS */
+
     .project-mark {
-      width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
-      padding: 24px; text-align: center;
-      background: radial-gradient(circle at 70% 25%, rgba(140,174,255,.18), transparent 38%), #15191e;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+
+      background:
+        radial-gradient(
+          circle at 70% 25%,
+          rgba(140,174,255,.18),
+          transparent 38%
+        ),
+        #15191e;
     }
+
     .project-mark strong {
-      color: #dce7ff; font-size: clamp(1.4rem, 3vw, 2.2rem); line-height: 1.2;
-      letter-spacing: 1px; font-weight: 600;
+      color: #dce7ff;
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      line-height: 1.2;
+      letter-spacing: 1px;
+      font-weight: 600;
     }
-    .project-mark span { display: block; color: #8caeff; font-size: .68rem; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; }
-    .artwork-info { padding: 19px; flex-grow: 1; display: flex; flex-direction: column; }
-    .artwork-kicker { color: #8caeff; text-transform: uppercase; font-size: .68rem; letter-spacing: 2px; margin-bottom: 7px; }
-    .artwork-title { font-size: 1rem; letter-spacing: .4px; margin: 0 0 7px; font-weight: 600; }
-    .artwork-meta { color: #999; font-size: .8rem; line-height: 1.7; }
-    .artwork-medium { color: #8caeff; font-size: .7rem; letter-spacing: 1.3px; text-transform: uppercase; margin-top: 12px; }
-    .project-links { margin-top: auto; padding-top: 17px; display: flex; flex-wrap: wrap; gap: 15px; font-size: .82rem; }
-    .project-links a { border-bottom: 1px solid #526b9b; }
-    .status { display: inline-block; align-self: flex-start; margin-top: 12px; padding: 3px 9px; border: 1px solid #526b9b; color: #b9ccf4; font-size: .65rem; letter-spacing: 1px; text-transform: uppercase; }
+
+    .project-mark span {
+      display: block;
+      color: #8caeff;
+      font-size: .68rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 12px;
+    }
+
+
+    /* PROJECT INFORMATION */
+
+    .artwork-info {
+      padding: 19px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .artwork-kicker {
+      color: #8caeff;
+      text-transform: uppercase;
+      font-size: .68rem;
+      letter-spacing: 2px;
+      margin-bottom: 7px;
+    }
+
+    .artwork-title {
+      font-size: 1rem;
+      letter-spacing: .4px;
+      margin: 0 0 7px;
+      font-weight: 600;
+    }
+
+    .artwork-meta {
+      color: #999;
+      font-size: .8rem;
+      line-height: 1.7;
+    }
+
+    .artwork-medium {
+      color: #8caeff;
+      font-size: .7rem;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      margin-top: 12px;
+    }
+
+    .project-links {
+      margin-top: auto;
+      padding-top: 17px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: .82rem;
+    }
+
+    .project-links a {
+      border-bottom: 1px solid #526b9b;
+    }
+
+    .status {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: 12px;
+      padding: 3px 9px;
+      border: 1px solid #526b9b;
+      color: #b9ccf4;
+      font-size: .65rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+
+    /* TECHNICAL WORK SAMPLE */
+
     .code-panel {
-      width: 100%; height: 100%; min-height: 250px; padding: 22px; overflow: hidden;
-      background: #10151c; color: #b9ccf4; font: .72rem/1.7 ui-monospace, SFMono-Regular, Consolas, monospace;
-      white-space: pre-wrap; overflow-wrap: anywhere;
+      width: 100%;
+      height: 100%;
+      min-height: 250px;
+      padding: 22px;
+      overflow: hidden;
+      background: #10151c;
+      color: #b9ccf4;
+      font: .72rem/1.7 ui-monospace, SFMono-Regular, Consolas, monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
     }
-    .note { color: #777; font-size: .76rem; margin-top: 16px; }
-    footer { border-top: 1px solid #292929; padding: 38px 0; text-align: center; color: #777; font-size: .78rem; }
-    .footer-links { margin: 15px 0; }
-    .footer-links a { display: inline-block; margin: 0 10px; color: #888; }
-    .footer-links a:hover { color: #8caeff; }
+
+
+    /* NOTES */
+
+    .note {
+      color: #777;
+      font-size: .76rem;
+      margin-top: 16px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid #292929;
+      padding: 38px 0;
+      text-align: center;
+      color: #777;
+      font-size: .78rem;
+    }
+
+    .footer-links {
+      margin: 15px 0;
+    }
+
+    .footer-links a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #888;
+    }
+
+    .footer-links a:hover {
+      color: #8caeff;
+    }
+
+
+    /* TABLET AND MOBILE */
 
     @media (max-width: 768px) {
-      .menu-toggle { display: block; }
-      .nav-links {
-        display: none; position: absolute; top: 75px; left: 0; width: 100%; background: #181818;
-        flex-direction: column; padding: 24px; gap: 18px; border-bottom: 1px solid #333;
+
+      .menu-toggle {
+        display: block;
       }
-      .nav-links.active { display: flex; }
-      .hero { min-height: 390px; background-position: 58% center; }
-      .hero-content { padding: 70px 0; }
-      section { padding: 55px 0; }
-      .artist-panel { grid-template-columns: 1fr; }
-      .signature { width: 145px; }
-      .artwork-image-container { height: 220px; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #181818;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px;
+        gap: 18px;
+        border-bottom: 1px solid #333;
+      }
+
+      /* Matches the JavaScript class toggle */
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hero {
+        min-height: 390px;
+        background-position: 58% center;
+      }
+
+      .hero-content {
+        padding: 70px 0;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .artist-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .signature {
+        width: 145px;
+      }
+
+      .artwork-image-container {
+        height: 220px;
+      }
     }
+
+
+    /* SMALL MOBILE */
+
     @media (max-width: 540px) {
-      .gallery { grid-template-columns: 1fr; gap: 18px; }
-      .artwork-image-container { height: 230px; }
-      .artist-panel { padding: 23px; }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .artwork-image-container {
+        height: 230px;
+      }
+
+      .artist-panel {
+        padding: 23px;
+      }
+
+      .hero .subline {
+        font-size: .72rem;
+        letter-spacing: 1.5px;
+      }
+
+      .footer-links a {
+        margin: 5px 8px;
+      }
     }
+
   </style>
 </head>
+
+
 <body>
-  <nav>
+
+  <!-- NAVIGATION -->
+
+  <nav aria-label="Main navigation">
     <div class="nav-inner">
-      <a href="index.html" class="brand">RYAN BOIVIN <span>DIGITAL</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <a href="index.html" class="brand">
+        RYAN BOIVIN <span>DIGITAL</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        ☰
+      </button>
+
       <div class="nav-links" id="navLinks">
+
         <a href="index.html">Home</a>
         <a href="index.html#digital">Digital</a>
         <a href="index.html#about">About</a>
@@ -146,197 +596,635 @@
         <a href="art.html">Art</a>
         <a href="blog.html">Blog</a>
         <a href="index.html#contact">Contact</a>
+
       </div>
     </div>
   </nav>
 
+
+  <!-- HERO -->
+
   <header class="hero">
     <div class="container">
+
       <div class="hero-content">
+
         <div class="eyebrow">04 / Projects</div>
-        <div class="subline">Selected client work · digital development · technical projects</div>
-        <h1>Projects & <span>Development</span></h1>
-        <p>A working portfolio of completed projects, technical experiments and initiatives in development. Each entry identifies the work, its current status and Ryan Boivin's contribution.</p>
+
+        <div class="subline">
+          Selected client work · digital development · technical projects
+        </div>
+
+        <h1>
+          Projects & <span>Development</span>
+        </h1>
+
+        <p>
+          A working portfolio of completed projects, technical experiments
+          and initiatives in development. Each entry identifies the work,
+          its current status and Ryan Boivin's contribution.
+        </p>
+
       </div>
     </div>
   </header>
 
+
+  <!-- MAIN CONTENT -->
+
   <main class="container">
+
+
+    <!-- OVERVIEW -->
+
     <section id="overview">
+
       <div class="eyebrow">Portfolio overview</div>
+
       <h2 class="section-heading">Work, in Practice</h2>
+
       <div class="artist-panel">
+
         <div class="about-text">
-          <p>This portfolio documents selected work by Ryan Boivin across web design and development, digital strategy, online business infrastructure, research and emerging technology.</p>
-          <p>Completed work is distinguished from ongoing and planned initiatives. Project descriptions focus on the work undertaken, the tools and capabilities involved, and links to live projects where available.</p>
-          <p>The portfolio will continue to evolve as projects are completed, new collaborations develop and technical work is documented.</p>
+
+          <p>
+            This portfolio documents selected work by Ryan Boivin across
+            web design and development, digital strategy, online business
+            infrastructure, research and emerging technology.
+          </p>
+
+          <p>
+            Completed work is distinguished from ongoing and planned
+            initiatives. Project descriptions focus on the work undertaken,
+            the tools and capabilities involved, and links to live projects
+            where available.
+          </p>
+
+          <p>
+            The portfolio will continue to evolve as projects are completed,
+            new collaborations develop and technical work is documented.
+          </p>
+
           <div class="proposal-row">
-            <a href="index.html#contact" class="button primary">Discuss a Project</a>
-            <a href="blog.html" class="button">Research & Writing</a>
+
+            <a href="index.html#contact" class="button primary">
+              Discuss a Project
+            </a>
+
+            <a href="blog.html" class="button">
+              Research & Writing
+            </a>
+
           </div>
         </div>
-        <img src="https://raw.githubusercontent.com/boivinryan/profile/refs/heads/main/images/signature-ryan-bw.png" alt="Ryan Boivin signature" class="signature">
+
+        <img
+          src="https://raw.githubusercontent.com/boivinryan/profile/refs/heads/main/images/signature-ryan-bw.png"
+          alt="Ryan Boivin signature"
+          class="signature"
+          loading="lazy">
+
       </div>
     </section>
 
+
     <hr class="divider">
+
+
+    <!-- COMPLETED PROJECTS -->
 
     <section id="completed">
+
       <div class="eyebrow">01 / Delivered work</div>
-      <h2 class="section-heading">Completed & Published Projects</h2>
-      <p class="section-intro">Selected client and independent work. These entries describe projects that have been built or published; individual project details can be expanded as case studies are developed.</p>
+
+      <h2 class="section-heading">
+        Completed & Published Projects
+      </h2>
+
+      <p class="section-intro">
+        Selected client and independent work. These entries describe
+        projects that have been built or published; individual project
+        details can be expanded as case studies are developed.
+      </p>
+
 
       <div class="gallery">
-        <article class="artwork">
+
+
+        <!-- CHRIS'S PLACE -->
+
+        <article class="artwork" id="chris-place">
+
           <div class="artwork-image-container">
-            <div class="project-mark"><div><strong>Chris's Place</strong><span>Website · Digital Strategy</span></div></div>
+
+            <div class="project-mark">
+              <div>
+                <strong>Chris's Place</strong>
+                <span>Website · Digital Strategy</span>
+              </div>
+            </div>
+
           </div>
+
           <div class="artwork-info">
-            <div class="artwork-kicker">Client project · Website development</div>
-            <h3 class="artwork-title">Chris's Place</h3>
-            <div class="artwork-meta">Website development and digital strategy for Chris's Place. This project forms part of Ryan Boivin's client work in online presence, content and digital communications.</div>
-            <div class="artwork-medium">Web design · Development · Digital strategy</div>
-            <span class="status">Completed work</span>
-            <div class="project-links"><a href="https://chrisplace.ca/" target="_blank" rel="noopener noreferrer">Visit chrisplace.ca ↗</a></div>
+
+            <div class="artwork-kicker">
+              Client project · Website development
+            </div>
+
+            <h3 class="artwork-title">
+              Chris's Place
+            </h3>
+
+            <div class="artwork-meta">
+              Website development and digital strategy for Chris's Place.
+              This project forms part of Ryan Boivin's client work in
+              online presence, content and digital communications.
+            </div>
+
+            <div class="artwork-medium">
+              Web design · Development · Digital strategy
+            </div>
+
+            <span class="status">
+              Completed work
+            </span>
+
+            <div class="project-links">
+              <a
+                href="https://chrisplace.ca/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Visit chrisplace.ca ↗
+              </a>
+            </div>
+
           </div>
         </article>
 
-        <article class="artwork">
+
+        <!-- KYLE DIOTTE COACHING -->
+
+        <article class="artwork" id="kyle-diotte">
+
           <div class="artwork-image-container">
-            <div class="project-mark"><div><strong>Kyle Diotte Coaching</strong><span>Website · Digital Presence</span></div></div>
+
+            <div class="project-mark">
+              <div>
+                <strong>Kyle Diotte Coaching</strong>
+                <span>Website · Digital Presence</span>
+              </div>
+            </div>
+
           </div>
+
           <div class="artwork-info">
-            <div class="artwork-kicker">Client project · Website development</div>
-            <h3 class="artwork-title">Kyle Diotte Coaching</h3>
-            <div class="artwork-meta">Website development and digital strategy supporting the client's online presence, content and service presentation.</div>
-            <div class="artwork-medium">Web design · Development · Digital strategy</div>
-            <span class="status">Completed work</span>
-            <div class="project-links"><a href="https://kylediotte.ca/" target="_blank" rel="noopener noreferrer">Visit kylediotte.ca ↗</a></div>
+
+            <div class="artwork-kicker">
+              Client project · Website development
+            </div>
+
+            <h3 class="artwork-title">
+              Kyle Diotte Coaching
+            </h3>
+
+            <div class="artwork-meta">
+              Website development and digital strategy supporting
+              the client's online presence, content and service presentation.
+            </div>
+
+            <div class="artwork-medium">
+              Web design · Development · Digital strategy
+            </div>
+
+            <span class="status">
+              Completed work
+            </span>
+
+            <div class="project-links">
+              <a
+                href="https://kylediotte.ca/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Visit kylediotte.ca ↗
+              </a>
+            </div>
+
           </div>
         </article>
 
-        <article class="artwork">
+
+        <!-- RYAN BOIVIN DIGITAL -->
+
+        <article class="artwork" id="ryan-boivin-digital">
+
           <div class="artwork-image-container">
-            <div class="project-mark"><div><strong>Ryan Boivin<br>Digital</strong><span>Independent platform</span></div></div>
+
+            <div class="project-mark">
+              <div>
+                <strong>Ryan Boivin<br>Digital</strong>
+                <span>Independent platform</span>
+              </div>
+            </div>
+
           </div>
+
           <div class="artwork-info">
-            <div class="artwork-kicker">Independent project · Ongoing</div>
-            <h3 class="artwork-title">Ryan Boivin Digital</h3>
-            <div class="artwork-meta">Design and development of an independent professional platform for digital projects, research, writing and consulting. Work includes site architecture, HTML/CSS, SEO, metadata, Search Console and ongoing content development.</div>
-            <div class="artwork-medium">HTML · CSS · SEO · Search Console · Content</div>
-            <span class="status">Ongoing</span>
-            <div class="project-links"><a href="https://ryanboivin.ca/" target="_blank" rel="noopener noreferrer">Visit ryanboivin.ca ↗</a></div>
+
+            <div class="artwork-kicker">
+              Independent project · Ongoing
+            </div>
+
+            <h3 class="artwork-title">
+              Ryan Boivin Digital
+            </h3>
+
+            <div class="artwork-meta">
+              Design and development of an independent professional
+              platform for digital projects, research, writing and consulting.
+              Work includes site architecture, HTML/CSS, SEO, metadata,
+              Search Console and ongoing content development.
+            </div>
+
+            <div class="artwork-medium">
+              HTML · CSS · SEO · Search Console · Content
+            </div>
+
+            <span class="status">
+              Ongoing
+            </span>
+
+            <div class="project-links">
+              <a
+                href="https://ryanboivin.ca/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Visit ryanboivin.ca ↗
+              </a>
+            </div>
+
           </div>
         </article>
 
-        <article class="artwork">
+
+        <!-- AI AND API INTEGRATION -->
+
+        <article class="artwork" id="ai-integration">
+
           <div class="artwork-image-container">
-            <div class="code-panel" aria-label="Placeholder for a selected AI and API integration code excerpt">&lt;!-- Selected AI / API integration work --&gt;
 
-Code excerpt to be added:
-Insert a representative, non-sensitive
-snippet from the integration work.
+            <div class="code-panel" role="note">
 
-Document:
-- language and libraries
-- API or service used
-- what the code does
-- what you implemented and tested</div>
+Selected AI / API Integration Work
+
+Project documentation in preparation.
+
+Areas of development:
+
+- JavaScript and API communication
+- AI-assisted development
+- Interactive application interfaces
+- Request and response handling
+- Dynamic content rendering
+- Testing and implementation
+
+A representative, non-sensitive code excerpt
+and technical explanation will be published
+as the work sample is documented.
+
+            </div>
+
           </div>
+
           <div class="artwork-info">
-            <div class="artwork-kicker">Technical development · Selected work</div>
-            <h3 class="artwork-title">AI & API Integration</h3>
-            <div class="artwork-meta">A technical work sample documenting AI-assisted development and API integration experiments. A representative code excerpt and a short explanation of the implementation will be added here.</div>
-            <div class="artwork-medium">AI-assisted development · API integration · Testing</div>
-            <span class="status">Work sample in preparation</span>
-            <div class="project-links"><a href="mailto:boivinryan1@gmail.com">Request project details ↗</a></div>
+
+            <div class="artwork-kicker">
+              Technical development · Selected work
+            </div>
+
+            <h3 class="artwork-title">
+              AI & API Integration
+            </h3>
+
+            <div class="artwork-meta">
+              A technical work sample documenting AI-assisted development
+              and API integration experiments. A representative code
+              excerpt and a short explanation of the implementation
+              will be added here.
+            </div>
+
+            <div class="artwork-medium">
+              AI-assisted development · API integration · Testing
+            </div>
+
+            <span class="status">
+              Work sample in preparation
+            </span>
+
+            <div class="project-links">
+              <a href="mailto:boivinryan1@gmail.com">
+                Request project details ↗
+              </a>
+            </div>
+
           </div>
         </article>
+
+
       </div>
+
     </section>
 
+
     <hr class="divider">
+
+
+    <!-- ACTIVE DEVELOPMENT -->
 
     <section id="in-progress">
+
       <div class="eyebrow">02 / Active development</div>
-      <h2 class="section-heading">Ongoing & In-Development Projects</h2>
-      <p class="section-intro">Projects at an active planning or development stage. Status descriptions will be updated as work progresses.</p>
+
+      <h2 class="section-heading">
+        Ongoing & In-Development Projects
+      </h2>
+
+      <p class="section-intro">
+        Projects at an active planning or development stage.
+        Status descriptions will be updated as work progresses.
+      </p>
+
 
       <div class="gallery">
-        <article class="artwork">
+
+
+        <!-- THE SCRATCHING POST -->
+
+        <article class="artwork" id="scratching-post">
+
           <div class="artwork-image-container">
-            <div class="project-mark"><div><strong>The Scratching Post</strong><span>Edmonton, Alberta</span></div></div>
+
+            <div class="project-mark">
+              <div>
+                <strong>The Scratching Post</strong>
+                <span>Edmonton, Alberta</span>
+              </div>
+            </div>
+
           </div>
+
           <div class="artwork-info">
-            <div class="artwork-kicker">Media & community initiative · 2027</div>
-            <h3 class="artwork-title">The Scratching Post</h3>
-            <div class="artwork-meta">Planned podcast and men's community initiative affiliated with Chris's Place, owned and operated by CEO Ken Kidder. Anticipated areas of contribution include digital media, podcast development, online content and supporting digital presence.</div>
-            <div class="artwork-medium">Podcast development · Digital media · Community</div>
-            <span class="status">In development · 2027</span>
+
+            <div class="artwork-kicker">
+              Media & community initiative · 2027
+            </div>
+
+            <h3 class="artwork-title">
+              The Scratching Post
+            </h3>
+
+            <div class="artwork-meta">
+              Planned podcast and men's community initiative affiliated
+              with Chris's Place, owned and operated by CEO Ken Kidder.
+              Anticipated areas of contribution include digital media,
+              podcast development, online content and supporting
+              digital presence.
+            </div>
+
+            <div class="artwork-medium">
+              Podcast development · Digital media · Community
+            </div>
+
+            <span class="status">
+              In development · 2027
+            </span>
+
           </div>
         </article>
 
-        <article class="artwork">
+
+        <!-- FUTURE PROJECTS -->
+
+        <article class="artwork" id="future-projects">
+
           <div class="artwork-image-container">
-            <div class="project-mark"><div><strong>2027 Projects</strong><span>Development pipeline</span></div></div>
+
+            <div class="project-mark">
+              <div>
+                <strong>2027 Projects</strong>
+                <span>Development pipeline</span>
+              </div>
+            </div>
+
           </div>
+
           <div class="artwork-info">
-            <div class="artwork-kicker">Independent & client work · 2027</div>
-            <h3 class="artwork-title">Additional Digital Projects</h3>
-            <div class="artwork-meta">A space for additional client engagements, digital products, research tools and technical projects as they are confirmed and developed.</div>
-            <div class="artwork-medium">Digital strategy · Systems · Research · Development</div>
-            <span class="status">Upcoming</span>
+
+            <div class="artwork-kicker">
+              Independent & client work · 2027
+            </div>
+
+            <h3 class="artwork-title">
+              Additional Digital Projects
+            </h3>
+
+            <div class="artwork-meta">
+              A space for additional client engagements, digital products,
+              research tools and technical projects as they are confirmed
+              and developed.
+            </div>
+
+            <div class="artwork-medium">
+              Digital strategy · Systems · Research · Development
+            </div>
+
+            <span class="status">
+              Upcoming
+            </span>
+
           </div>
         </article>
+
+
       </div>
+
     </section>
+
 
     <hr class="divider">
 
+
+    <!-- WORKING APPROACH -->
+
     <section id="approach">
+
       <div class="eyebrow">03 / Working approach</div>
-      <h2 class="section-heading">Documenting the Work</h2>
-      <p class="section-intro">This portfolio is maintained as a record of practical work and continuing development. Completed projects, experiments and planned initiatives are labelled separately so visitors can distinguish delivered work from work still underway.</p>
+
+      <h2 class="section-heading">
+        Documenting the Work
+      </h2>
+
+      <p class="section-intro">
+        This portfolio is maintained as a record of practical work
+        and continuing development. Completed projects, experiments
+        and planned initiatives are labelled separately so visitors
+        can distinguish delivered work from work still underway.
+      </p>
+
     </section>
+
+
   </main>
 
+
+  <!-- FOOTER -->
+
   <footer>
+
     <div class="container">
+
       <div class="footer-links">
-        <a href="mailto:boivinryan1@gmail.com" target="_blank" rel="noopener">Email</a>
-        <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener">X</a>
-        <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener">YouTube</a>
+
+        <a href="mailto:boivinryan1@gmail.com">
+          Email
+        </a>
+
+        <a
+          href="https://facebook.com/ryan.m.boivin"
+          target="_blank"
+          rel="noopener noreferrer">
+          Facebook
+        </a>
+
+        <a
+          href="https://instagram.com/ryanmichaelboivin"
+          target="_blank"
+          rel="noopener noreferrer">
+          Instagram
+        </a>
+
+        <a
+          href="https://linkedin.com/in/ryanboivin"
+          target="_blank"
+          rel="noopener noreferrer">
+          LinkedIn
+        </a>
+
+        <a
+          href="https://x.com/RyanBoivin"
+          target="_blank"
+          rel="noopener noreferrer">
+          X
+        </a>
+
+        <a
+          href="https://youtube.com/@Ryan-Boivin"
+          target="_blank"
+          rel="noopener noreferrer">
+          YouTube
+        </a>
+
       </div>
-      <p>© 2026 Ryan Boivin. All rights reserved.</p>
+
+
+      <p>
+        © 2026 Ryan Boivin. All rights reserved.
+      </p>
+
+
       <div class="footer-links">
+
         <a href="index.html">Home</a>
         <a href="index.html#research">Research</a>
         <a href="projects.html">Projects</a>
         <a href="art.html">Art</a>
         <a href="blog.html">Blog</a>
         <a href="index.html#contact">Contact</a>
+
       </div>
+
     </div>
+
   </footer>
 
+
+  <!-- MOBILE NAVIGATION SCRIPT -->
+
   <script>
+
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
+
+
     menuToggle.addEventListener('click', () => {
+
       const isOpen = navLinks.classList.toggle('active');
-      menuToggle.setAttribute('aria-expanded', String(isOpen));
+
+      menuToggle.setAttribute(
+        'aria-expanded',
+        String(isOpen)
+      );
+
+      menuToggle.setAttribute(
+        'aria-label',
+        isOpen ? 'Close navigation' : 'Open navigation'
+      );
+
       menuToggle.textContent = isOpen ? '×' : '☰';
+
     });
+
+
+    // Close the mobile menu after selecting a navigation link
+
     navLinks.querySelectorAll('a').forEach(link => {
+
       link.addEventListener('click', () => {
+
         navLinks.classList.remove('active');
-        menuToggle.setAttribute('aria-expanded', 'false');
+
+        menuToggle.setAttribute(
+          'aria-expanded',
+          'false'
+        );
+
+        menuToggle.setAttribute(
+          'aria-label',
+          'Open navigation'
+        );
+
         menuToggle.textContent = '☰';
+
       });
+
     });
+
+
+    // Allow keyboard users to close the menu with Escape
+
+    document.addEventListener('keydown', event => {
+
+      if (event.key === 'Escape') {
+
+        navLinks.classList.remove('active');
+
+        menuToggle.setAttribute(
+          'aria-expanded',
+          'false'
+        );
+
+        menuToggle.setAttribute(
+          'aria-label',
+          'Open navigation'
+        );
+
+        menuToggle.textContent = '☰';
+
+      }
+
+    });
+
   </script>
+
 </body>
 </html>
