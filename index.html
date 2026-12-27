@@ -1,25 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <meta name="google-site-verification" content="soR8scqjffW55QORBnetyN3sOq9iEIHsGcsod4fUzYo">
+
 <title>Ryan Boivin Digital | Technology, Systems &amp; Research</title>
+
 <meta name="description" content="Ryan Boivin Digital — digital operations, technology, systems development, independent research, policy analysis and creative work.">
+
 <meta name="author" content="Ryan Boivin">
+
 <link rel="canonical" href="https://ryanboivin.ca/">
+
 <meta property="og:title" content="Ryan Boivin Digital">
 <meta property="og:description" content="Digital systems, technology, research and creative work.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ryanboivin.ca/">
 <meta property="og:image" content="https://ryanboivin.ca/images/Neon Android Overlooking the Cyberpunk City.png">
+
 <link rel="icon" href="/images/favicon.ico">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
 <style>
+
 /* GENERAL */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -40,7 +56,7 @@ body {
 a {
     color: #9bbcff;
     text-decoration: none;
-    transition: 0.2s;
+    transition: color .2s ease;
 }
 
 a:hover {
@@ -73,12 +89,14 @@ h2 {
     margin-bottom: 35px;
 }
 
-/* NAVIGATION */
+
+/* NAVIGATION — MATCHES BLOG.HTML */
+
 nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(18,18,18,0.96);
+    background: rgba(18,18,18,.96);
     border-bottom: 1px solid #292929;
     backdrop-filter: blur(10px);
 }
@@ -86,58 +104,62 @@ nav {
 .nav-inner {
     width: 90%;
     max-width: 1100px;
+    min-height: 75px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    min-height: 75px;
 }
 
 .brand {
+    color: #fff;
     font-size: 1.15rem;
     font-weight: 700;
     letter-spacing: 1px;
-    color: white;
+    white-space: nowrap;
 }
 
 .brand span {
     color: #8caeff;
 }
+
 .nav-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
 }
 
 .nav-links a {
     color: #aaa;
-    font-size: 0.85rem;
+    font-size: .85rem;
 }
 
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: #fff;
 }
 
 .menu-toggle {
-  display: none;
-  border: 0;
-  background: none;
-  color: #fff;
-  font-size: 1.7rem;
-  cursor: pointer;
-  line-height: 1;
+    display: none;
+    border: 0;
+    background: none;
+    color: #fff;
+    font-size: 1.7rem;
+    cursor: pointer;
+    line-height: 1;
 }
 
+
 /* HERO */
+
 .hero {
     min-height: 570px;
     display: flex;
     align-items: center;
     background:
-        linear-gradient(rgba(18,18,18,0.75), rgba(18,18,18,0.96)),
+        linear-gradient(rgba(18,18,18,.75), rgba(18,18,18,.96)),
         url('/images/Neon Android Overlooking the Cyberpunk City.png') center/cover;
+    border-bottom: 1px solid #292929;
 }
 
 .hero-content {
@@ -147,7 +169,7 @@ nav {
 
 .eyebrow {
     color: #8caeff;
-    font-size: 0.8rem;
+    font-size: .8rem;
     text-transform: uppercase;
     letter-spacing: 3px;
     margin-bottom: 20px;
@@ -175,6 +197,9 @@ nav {
     margin-bottom: 35px;
 }
 
+
+/* BUTTONS */
+
 .buttons {
     display: flex;
     flex-wrap: wrap;
@@ -186,8 +211,8 @@ nav {
     padding: 12px 22px;
     border: 1px solid #555;
     color: #ddd;
-    font-size: 0.85rem;
-    transition: 0.2s;
+    font-size: .85rem;
+    transition: .2s;
 }
 
 .button:hover {
@@ -206,7 +231,9 @@ nav {
     background: white;
 }
 
+
 /* DIGITAL SERVICES */
+
 .digital-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -214,35 +241,11 @@ nav {
 }
 
 .digital-card {
+    display: block;
     background: #1b1b1b;
     padding: 28px;
     border: 1px solid #292929;
-    transition: 0.2s;
-}
-
-.digital-card:hover {
-    border-color: #667fae;
-    transform: translateY(-3px);
-}
-
-.digital-card h3 {
-    margin-bottom: 10px;
-    font-size: 1.1rem;
-}
-
-.digital-card p {
-    color: #999;
-    font-size: 0.9rem;
-}
-
-.card-number {
-    color: #8caeff;
-    font-size: 0.8rem;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-}
-.digital-card {
-    display: block;
+    transition: transform .2s ease, border-color .2s ease;
     color: inherit;
     text-decoration: none;
     cursor: pointer;
@@ -257,7 +260,27 @@ nav {
     outline: 2px solid #8caeff;
     outline-offset: 4px;
 }
+
+.digital-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.digital-card p {
+    color: #999;
+    font-size: .9rem;
+}
+
+.card-number {
+    color: #8caeff;
+    font-size: .8rem;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+
 /* ABOUT */
+
 .about-content {
     max-width: 800px;
     color: #aaa;
@@ -267,7 +290,9 @@ nav {
     margin-bottom: 18px;
 }
 
+
 /* RESEARCH */
+
 .research-card {
     background: #1b1b1b;
     padding: 24px;
@@ -278,7 +303,7 @@ nav {
 .pub-type {
     color: #8caeff;
     text-transform: uppercase;
-    font-size: 0.75rem;
+    font-size: .75rem;
     letter-spacing: 2px;
     margin-bottom: 8px;
 }
@@ -298,10 +323,12 @@ nav {
 
 .pub-desc {
     color: #999;
-    font-size: 0.9rem;
+    font-size: .9rem;
 }
 
+
 /* PROJECTS */
+
 .projects-section {
     background: #121212;
 }
@@ -325,7 +352,9 @@ nav {
     margin-bottom: 25px;
 }
 
+
 /* ART */
+
 .art-section {
     background: #121212;
 }
@@ -349,7 +378,9 @@ nav {
     margin-bottom: 25px;
 }
 
+
 /* CONTACT */
+
 .contact-content {
     max-width: 650px;
 }
@@ -381,7 +412,9 @@ form button {
     font-family: inherit;
 }
 
+
 /* FOOTER */
+
 footer {
     border-top: 1px solid #292929;
     padding: 45px 0;
@@ -403,41 +436,48 @@ footer {
     display: inline-block;
     margin: 0 10px;
     color: #888;
-    font-size: 0.85rem;
+    font-size: .85rem;
+}
+
+.footer-links a:hover {
+    color: #8caeff;
 }
 
 footer p {
     color: #666;
-    font-size: 0.8rem;
+    font-size: .8rem;
 }
 
-/* MOBILE */
+
+/* MOBILE — MATCHES BLOG.HTML */
+
 @media (max-width: 768px) {
-   .menu-toggle {
-  display: block;
-}
 
-.nav-inner {
-  position: relative;
-}
+    .menu-toggle {
+        display: block;
+    }
 
-.nav-links {
-  display: none;
-  position: absolute;
-  top: 75px;
-  left: -5.56%;
-  width: 111.12%;
-  background: #181818;
-  flex-direction: column;
-  align-items: center;
-  padding: 24px;
-  gap: 18px;
-  border-bottom: 1px solid #333;
-}
+    .nav-inner {
+        position: relative;
+    }
 
-.nav-links.is-open {
-  display: flex;
-}
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: -5.56%;
+        width: 111.12%;
+        background: #181818;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px;
+        gap: 18px;
+        border-bottom: 1px solid #333;
+    }
+
+    .nav-links.is-open {
+        display: flex;
+    }
 
     .digital-grid,
     .projects-content,
@@ -452,51 +492,84 @@ footer p {
     section {
         padding: 65px 0;
     }
+
 }
+
+@media (max-width: 540px) {
+
+    .footer-links a {
+        margin: 6px 8px;
+    }
+
+}
+
 </style>
+
 </head>
+
 
 <body>
 
+
 <!-- NAVIGATION -->
- <nav aria-label="Main navigation">
-  <div class="nav-inner">
-    <a href="index.html" class="brand">RYAN BOIVIN <span>DIGITAL</span></a>
-<button class="menu-toggle" type="button"
-  aria-label="Open navigation"
-  aria-expanded="false"
-  aria-controls="primary-navigation">
 
-  <i class="fa fa-bars" aria-hidden="true"></i>
+<nav aria-label="Main navigation">
 
-</button>
-    <div class="nav-links" id="primary-navigation">
+    <div class="nav-inner">
 
-  <a href="index.html">Home</a>
-  <a href="index.html#digital">Digital</a>
-  <a href="index.html#about">About</a>
-  <a href="index.html#research">Research</a>
-  <a href="projects.html">Projects</a>
-  <a href="art.html">Art</a>
-  <a href="blog.html" aria-current="page">Blog</a>
-  <a href="index.html#contact">Contact</a>
+        <a href="index.html" class="brand">
+            RYAN BOIVIN <span>DIGITAL</span>
+        </a>
 
-</div>
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="primary-navigation">
+
+            <i class="fa fa-bars" aria-hidden="true"></i>
+
+        </button>
+
+        <div class="nav-links" id="primary-navigation">
+
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="index.html#digital">Digital</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#research">Research</a>
+            <a href="projects.html">Projects</a>
+            <a href="art.html">Art</a>
+            <a href="blog.html">Blog</a>
+            <a href="index.html#contact">Contact</a>
+
+        </div>
+
+    </div>
+
 </nav>
 
 
 <!-- HERO -->
+
 <header class="hero" id="home">
+
     <div class="container">
+
         <div class="hero-content">
-            <div class="eyebrow">Independent Digital Portfolio</div>
+
+            <div class="eyebrow">
+                Independent Digital Portfolio
+            </div>
 
             <h1>
                 Ryan Boivin<br>
                 <span>Digital.</span>
             </h1>
 
-            <p class="hero-subtitle">Technology. Systems. Research.</p>
+            <p class="hero-subtitle">
+                Technology. Systems. Research.
+            </p>
 
             <p class="hero-description">
                 Exploring the intersection of digital technology,
@@ -506,18 +579,36 @@ footer p {
             </p>
 
             <div class="buttons">
-                <a href="#digital" class="button primary">Explore Digital</a>
-                <a href="#research" class="button">Research &amp; Analysis</a>
-                <a href="pdfs/Resume.pdf" class="button">Download Resume</a>
+
+                <a href="#digital" class="button primary">
+                    Explore Digital
+                </a>
+
+                <a href="#research" class="button">
+                    Research &amp; Analysis
+                </a>
+
+                <a href="pdfs/Resume.pdf" class="button">
+                    Download Resume
+                </a>
+
             </div>
+
         </div>
+
     </div>
+
 </header>
 
+
 <!-- DIGITAL -->
+
 <section id="digital">
+
     <div class="container">
+
         <div class="eyebrow">01 / Digital</div>
+
         <h2>Digital Operations &amp; Technology</h2>
 
         <p class="section-intro">
@@ -526,59 +617,86 @@ footer p {
             workflows, organizing information and making technology
             useful.
         </p>
-<div class="digital-grid">
 
-    <a href="projects.html#ryan-boivin-digital" class="digital-card">
-        <div class="card-number">01</div>
-        <h3>Digital Operations</h3>
-        <p>
-            Digital workflows, operational coordination,
-            process improvement and technology-enabled
-            organizational support.
-        </p>
-    </a>
+        <div class="digital-grid">
 
-    <a href="projects.html#chris-place" class="digital-card">
-        <div class="card-number">02</div>
-        <h3>Web Development</h3>
-        <p>
-            Website development, HTML, CSS, JavaScript,
-            content management and practical web solutions.
-        </p>
-    </a>
+            <a href="projects.html#ryan-boivin-digital" class="digital-card">
 
-    <a href="projects.html#ai-integration" class="digital-card">
-        <div class="card-number">03</div>
-        <h3>Systems & AI</h3>
-        <p>
-            Exploring AI-assisted workflows, API integration,
-            prompt engineering and technology-driven
-            process automation.
-        </p>
-    </a>
+                <div class="card-number">01</div>
 
-    <a href="projects.html#kyle-diotte" class="digital-card">
-        <div class="card-number">04</div>
-        <h3>Data & Analysis</h3>
-        <p>
-            Information organization, data tracking,
-            reporting, performance indicators and
-            analytical problem-solving.
-        </p>
-    </a>
+                <h3>Digital Operations</h3>
 
-</div>
+                <p>
+                    Digital workflows, operational coordination,
+                    process improvement and technology-enabled
+                    organizational support.
+                </p>
+
+            </a>
+
+
+            <a href="projects.html#chris-place" class="digital-card">
+
+                <div class="card-number">02</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Website development, HTML, CSS, JavaScript,
+                    content management and practical web solutions.
+                </p>
+
+            </a>
+
+
+            <a href="projects.html#ai-integration" class="digital-card">
+
+                <div class="card-number">03</div>
+
+                <h3>Systems &amp; AI</h3>
+
+                <p>
+                    Exploring AI-assisted workflows, API integration,
+                    prompt engineering and technology-driven
+                    process automation.
+                </p>
+
+            </a>
+
+
+            <a href="projects.html#kyle-diotte" class="digital-card">
+
+                <div class="card-number">04</div>
+
+                <h3>Data &amp; Analysis</h3>
+
+                <p>
+                    Information organization, data tracking,
+                    reporting, performance indicators and
+                    analytical problem-solving.
+                </p>
+
+            </a>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- ABOUT -->
+
 <section id="about">
+
     <div class="container">
+
         <div class="eyebrow">02 / About</div>
+
         <h2>About Ryan</h2>
 
         <div class="about-content">
+
             <p>
                 I am an independent digital professional with
                 experience spanning technology, digital operations,
@@ -595,8 +713,9 @@ footer p {
 
             <p>
                 My work includes digital operations, AI-assisted
-                workflows, API integration, prompt engineering, technology-driven process automation, website development, information
-                management and independent research.
+                workflows, API integration, prompt engineering,
+                technology-driven process automation, website
+                development, information management and independent research.
             </p>
 
             <p>
@@ -605,15 +724,25 @@ footer p {
                 original acrylic paintings.
             </p>
 
-            <a href="pdfs/Resume.pdf" class="button">View Professional Resume</a>
+            <a href="pdfs/Resume.pdf" class="button">
+                View Professional Resume
+            </a>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- RESEARCH -->
+
 <section id="research">
+
     <div class="container">
+
         <div class="eyebrow">03 / Research</div>
+
         <h2>Research &amp; Analysis</h2>
 
         <p class="section-intro">
@@ -622,61 +751,102 @@ footer p {
             organizational decision-making and public affairs.
         </p>
 
+
         <div class="research-card">
+
             <div class="pub-type">Report</div>
+
             <div class="pub-title">
-                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/2026%20Canadian%20Economic%20Outlook.pdf" target="_blank" rel="noopener">
+
+                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/2026%20Canadian%20Economic%20Outlook.pdf"
+                   target="_blank"
+                   rel="noopener">
+
                     2026 Canadian Economic Outlook:
                     Restoring Per-Capita Growth
+
                 </a>
+
             </div>
+
             <div class="pub-desc">
                 An analytical report examining a plan to restore
                 Canadian per-capita growth through policy change,
                 productive investment and strategic household
                 debt reform.
             </div>
+
         </div>
 
+
         <div class="research-card">
+
             <div class="pub-type">Essay</div>
+
             <div class="pub-title">
-                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Decision-Making%20Under%20Institutional%20Constraint.pdf" target="_blank" rel="noopener">
+
+                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Decision-Making%20Under%20Institutional%20Constraint.pdf"
+                   target="_blank"
+                   rel="noopener">
+
                     Decision-Making Under Institutional Constraint:
                     How Incentives Shape Strategic Choices in
                     Public and Nonprofit Organizations
+
                 </a>
+
             </div>
+
             <div class="pub-desc">
                 An examination of how institutional incentives
                 influence strategic choices and organizational
                 decision-making.
             </div>
+
         </div>
 
+
         <div class="research-card">
+
             <div class="pub-type">Op-Ed</div>
+
             <div class="pub-title">
-                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Why%20Accuracy%20Matters%20More%20Than%20Consensus.pdf" target="_blank" rel="noopener">
+
+                <a href="https://raw.githubusercontent.com/boivinryan/profile/main/pdfs/Why%20Accuracy%20Matters%20More%20Than%20Consensus.pdf"
+                   target="_blank"
+                   rel="noopener">
+
                     Why Accuracy Matters More Than Consensus
+
                 </a>
+
             </div>
+
             <div class="pub-desc">
                 An opinion piece arguing for analytical rigour
                 over narrative comfort in policy and organizational
                 decision-making.
             </div>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- PROJECT PORTFOLIO -->
+
 <section class="projects-section" id="projects">
+
     <div class="container">
+
         <div class="eyebrow">04 / Projects</div>
 
         <div class="projects-content">
+
             <div class="projects-text">
+
                 <h2>Web Design and Software Projects</h2>
 
                 <p>
@@ -694,25 +864,40 @@ footer p {
                     as they take shape.
                 </p>
 
-                <a href="projects.html" class="button primary">Explore Projects →</a>
+                <a href="projects.html" class="button primary">
+                    Explore Projects →
+                </a>
+
             </div>
 
             <div>
-                <img src="images/Neon Android Overlooking the Cyberpunk City.png"
-                     alt="Ryan Boivin Projects"
-                     class="projects-image">
+
+                <img
+                    src="images/Neon Android Overlooking the Cyberpunk City.png"
+                    alt="Ryan Boivin Projects"
+                    class="projects-image">
+
             </div>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- ART PORTFOLIO -->
+
 <section class="art-section" id="art">
+
     <div class="container">
+
         <div class="eyebrow">05 / Creative Work</div>
 
         <div class="art-content">
+
             <div class="art-text">
+
                 <h2>Art &amp; Visual Expression</h2>
 
                 <p>
@@ -729,22 +914,36 @@ footer p {
                     explore a different visual perspective.
                 </p>
 
-                <a href="art.html" class="button primary">Explore Art Portfolio →</a>
+                <a href="art.html" class="button primary">
+                    Explore Art Portfolio →
+                </a>
+
             </div>
 
             <div>
-                <img src="images/toronto1.jpg"
-                     alt="Ryan Boivin creative portfolio"
-                     class="art-image">
+
+                <img
+                    src="images/toronto1.jpg"
+                    alt="Ryan Boivin creative portfolio"
+                    class="art-image">
+
             </div>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- BLOG -->
+
 <section id="blog">
+
     <div class="container">
+
         <div class="eyebrow">06 / Blog</div>
+
         <h2>Writing &amp; Ideas</h2>
 
         <p class="section-intro">
@@ -754,6 +953,7 @@ footer p {
         </p>
 
         <div class="about-content">
+
             <p>
                 The blog is a space for exploring ideas, examining
                 emerging developments and sharing observations
@@ -761,15 +961,25 @@ footer p {
                 and independent analysis.
             </p>
 
-            <a href="blog.html" class="button primary">Explore the Blog →</a>
+            <a href="blog.html" class="button primary">
+                Explore the Blog →
+            </a>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- CONTACT -->
+
 <section id="contact">
+
     <div class="container">
+
         <div class="eyebrow">07 / Contact</div>
+
         <h2>Get in Touch</h2>
 
         <p class="section-intro">
@@ -779,108 +989,175 @@ footer p {
         </p>
 
         <div class="contact-content">
+
             <form action="https://formspree.io/f/mykjpyro" method="POST">
-                <input type="text" name="Name" placeholder="Your Name" required>
-                <input type="email" name="Email" placeholder="Your Email" required>
-                <input type="text" name="Subject" placeholder="Subject" required>
-                <textarea name="Message" placeholder="Your Message" required></textarea>
-                <button type="submit" class="button primary">Send Message →</button>
+
+                <input
+                    type="text"
+                    name="Name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    name="Email"
+                    placeholder="Your Email"
+                    required>
+
+                <input
+                    type="text"
+                    name="Subject"
+                    placeholder="Subject"
+                    required>
+
+                <textarea
+                    name="Message"
+                    placeholder="Your Message"
+                    required></textarea>
+
+                <button type="submit" class="button primary">
+                    Send Message →
+                </button>
+
             </form>
+
         </div>
+
     </div>
+
 </section>
 
+
 <!-- FOOTER -->
+
 <footer>
+
     <div class="container">
+
         <div class="footer-links">
+
             <a href="mailto:boivinryan1@gmail.com">Email</a>
-            <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener">X</a>
-            <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener">YouTube</a>
+
+            <a href="https://facebook.com/ryan.m.boivin"
+               target="_blank" rel="noopener">Facebook</a>
+
+            <a href="https://instagram.com/ryanmichaelboivin"
+               target="_blank" rel="noopener">Instagram</a>
+
+            <a href="https://linkedin.com/in/ryanboivin"
+               target="_blank" rel="noopener">LinkedIn</a>
+
+            <a href="https://x.com/RyanBoivin"
+               target="_blank" rel="noopener">X</a>
+
+            <a href="https://youtube.com/@Ryan-Boivin"
+               target="_blank" rel="noopener">YouTube</a>
+
         </div>
 
         <p>© 2026 Ryan Boivin. All rights reserved.</p>
 
         <div class="footer-links">
+
             <a href="index.html">Home</a>
             <a href="index.html#research">Research</a>
             <a href="projects.html">Projects</a>
             <a href="art.html">Art</a>
             <a href="blog.html">Blog</a>
             <a href="index.html#contact">Contact</a>
+
         </div>
+
     </div>
+
 </footer>
 
+
+<!-- MOBILE NAVIGATION SCRIPT — MATCHES BLOG.HTML -->
+
 <script>
+
 const menuToggle = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".nav-links");
 
 menuToggle.addEventListener("click", () => {
-  const isOpen = navigation.classList.toggle("is-open");
 
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
+    const isOpen = navigation.classList.toggle("is-open");
 
-  menuToggle.setAttribute(
-    "aria-label",
-    isOpen ? "Close navigation" : "Open navigation"
-  );
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
 
-  menuToggle.innerHTML = isOpen
-    ? '<i class="fa fa-times" aria-hidden="true"></i>'
-    : '<i class="fa fa-bars" aria-hidden="true"></i>';
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    menuToggle.innerHTML = isOpen
+        ? '<i class="fa fa-times" aria-hidden="true"></i>'
+        : '<i class="fa fa-bars" aria-hidden="true"></i>';
+
 });
 
 navigation.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
 
-    navigation.classList.remove("is-open");
+    link.addEventListener("click", () => {
 
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Open navigation");
+        navigation.classList.remove("is-open");
 
-    menuToggle.innerHTML =
-      '<i class="fa fa-bars" aria-hidden="true"></i>';
+        menuToggle.setAttribute("aria-expanded", "false");
 
-  });
+        menuToggle.setAttribute("aria-label", "Open navigation");
+
+        menuToggle.innerHTML =
+            '<i class="fa fa-bars" aria-hidden="true"></i>';
+
+    });
+
 });
+
 </script>
 
-<!-- Structured Data: Person, Organization & Website -->
+
+<!-- STRUCTURED DATA: PERSON, ORGANIZATION & WEBSITE -->
+
 <script type="application/ld+json">
+
 {
   "@context": "https://schema.org",
   "@graph": [
+
     {
       "@type": "Person",
       "@id": "https://ryanboivin.ca/#person",
       "name": "Ryan Michael Boivin",
       "alternateName": "Ryan Boivin",
       "url": "https://ryanboivin.ca/",
+
       "jobTitle": [
         "Digital Strategist",
         "Technical Creative",
         "Web Developer",
         "B2B Growth & Business Development Professional"
       ],
+
       "description": "Saskatoon-based digital strategist and technical creative with experience spanning B2B SaaS, digital marketing, business development, web development, technical SEO, analytics, and digital operations. Combines strategic thinking with hands-on technical execution to build digital experiences, improve business processes, and support organizational growth.",
+
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Saskatoon",
         "addressRegion": "Saskatchewan",
         "addressCountry": "CA"
       },
+
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "University of Toronto",
         "sameAs": "https://www.utoronto.ca/"
       },
+
       "worksFor": {
         "@id": "https://ryanboivin.ca/#organization"
       },
+
       "knowsAbout": [
         "Digital Strategy",
         "B2B SaaS",
@@ -898,33 +1175,42 @@ navigation.querySelectorAll("a").forEach((link) => {
         "Digital Operations",
         "AI-Assisted Workflows"
       ],
+
       "sameAs": [
         "https://www.linkedin.com/in/ryanboivin/"
       ]
     },
+
     {
       "@type": "Organization",
       "@id": "https://ryanboivin.ca/#organization",
       "name": "Ryan Boivin Digital",
       "url": "https://ryanboivin.ca/",
+
       "founder": {
         "@id": "https://ryanboivin.ca/#person"
       }
     },
+
     {
       "@type": "WebSite",
       "@id": "https://ryanboivin.ca/#website",
       "url": "https://ryanboivin.ca/",
       "name": "Ryan Boivin Digital",
       "alternateName": "Ryan Michael Boivin — Portfolio & Digital Strategy",
+
       "description": "Professional portfolio and digital strategy platform covering technology, business, economics, digital marketing, and analytical research.",
+
       "publisher": {
         "@id": "https://ryanboivin.ca/#organization"
       },
+
       "inLanguage": "en-CA"
     }
+
   ]
 }
+
 </script>
 
 </body>
