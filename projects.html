@@ -173,7 +173,7 @@
           <div class="proposal-row">
             <a href="index.html#contact" class="button primary">Discuss a Project</a>
             <a href="blog.html" class="button">Research & Writing</a>
-          </div> 
+          </div>
         </div>
         <img src="https://raw.githubusercontent.com/boivinryan/profile/refs/heads/main/images/signature-ryan-bw.png" alt="Ryan Boivin signature" class="signature">
       </div>
@@ -184,24 +184,24 @@
     <section id="completed">
       <div class="eyebrow">01 / Delivered work</div>
       <h2 class="section-heading">Completed & Published Projects</h2>
-      <p class="section-intro">Selected client and independent work. These entries describe recent projects that have been built or published; individual project details can be expanded as case studies are developed.</p>
+      <p class="section-intro">Selected client and independent work. These entries describe projects that have been built or published; individual project details can be expanded as case studies are developed.</p>
 
       <div class="gallery">
- <article class="artwork" id="chris-place">
+        <article class="artwork">
           <div class="artwork-image-container">
-            <div class="project-mark"><div><strong>Chris' Place</strong><span>Website · Digital Strategy</span></div></div>
+            <div class="project-mark"><div><strong>Chris's Place</strong><span>Website · Digital Strategy</span></div></div>
           </div>
           <div class="artwork-info">
             <div class="artwork-kicker">Client project · Website development</div>
-            <h3 class="artwork-title">Chris' Place</h3>
-            <div class="artwork-meta">Website development and digital strategy for Chris' Place. This project forms part of Ryan Boivin's client work in online presence, content and digital communications.</div>
+            <h3 class="artwork-title">Chris's Place</h3>
+            <div class="artwork-meta">Website development and digital strategy for Chris's Place. This project forms part of Ryan Boivin's client work in online presence, content and digital communications.</div>
             <div class="artwork-medium">Web design · Development · Digital strategy</div>
             <span class="status">Completed work</span>
             <div class="project-links"><a href="https://chrisplace.ca/" target="_blank" rel="noopener noreferrer">Visit chrisplace.ca ↗</a></div>
           </div>
         </article>
 
-       <article class="artwork" id="kyle-diotte">
+        <article class="artwork">
           <div class="artwork-image-container">
             <div class="project-mark"><div><strong>Kyle Diotte Coaching</strong><span>Website · Digital Presence</span></div></div>
           </div>
@@ -215,7 +215,7 @@
           </div>
         </article>
 
-   <article class="artwork" id="ryan-boivin-digital">
+        <article class="artwork">
           <div class="artwork-image-container">
             <div class="project-mark"><div><strong>Ryan Boivin<br>Digital</strong><span>Independent platform</span></div></div>
           </div>
@@ -229,18 +229,19 @@
           </div>
         </article>
 
-     <article class="artwork" id="ai-integration">
+        <article class="artwork">
           <div class="artwork-image-container">
             <div class="code-panel" aria-label="Placeholder for a selected AI and API integration code excerpt">&lt;!-- Selected AI / API integration work --&gt;
-Code excerpt:
-Representative, non-sensitive JavaScript excerpt from the Joy AI coaching assistant.
+
+Code excerpt to be added:
+Insert a representative, non-sensitive
+snippet from the integration work.
 
 Document:
-    HTML, CSS and JavaScript; native Fetch API.
-    OpenAI Chat Completions API (GPT-4).
-    Interactive AI chat interface with custom system instructions and conversation history.
-    Implemented API communication, dynamic message rendering, local storage and responsive interface behaviour.
-    Document verified functionality and testing as development progresses.</div>
+- language and libraries
+- API or service used
+- what the code does
+- what you implemented and tested</div>
           </div>
           <div class="artwork-info">
             <div class="artwork-kicker">Technical development · Selected work</div>
@@ -252,7 +253,6 @@ Document:
           </div>
         </article>
       </div>
-      <p class="note">Client descriptions are intentionally concise. Add specific deliverables, tools and outcomes only where they can be accurately documented.</p>
     </section>
 
     <hr class="divider">
@@ -296,27 +296,21 @@ Document:
     <section id="approach">
       <div class="eyebrow">03 / Working approach</div>
       <h2 class="section-heading">Documenting the Work</h2>
-      <p class="section-intro">This portfolio is a living record of practical work, independent projects, and ongoing professional development. It includes commercial engagements, self-directed initiatives, technical experiments, research, and projects in development. Completed work, ongoing contributions, experiments, and planned initiatives are clearly distinguished so visitors can understand what has been delivered, what is currently underway, and what is being explored.</p>
-    </section>
-  </main>
-
-<!-- End gallery -->
+      <p class="section-intro">This portfolio is maintained as a record of practical work and continuing development. Completed projects, experiments and planned initiatives are labelled separately so visitors can distinguish delivered work from work still underway.</p>
     </section>
   </main>
 
   <footer>
     <div class="container">
       <div class="footer-links">
-        <a href="mailto:boivinryan1@gmail.com">Email</a>
+        <a href="mailto:boivinryan1@gmail.com" target="_blank" rel="noopener">Email</a>
         <a href="https://facebook.com/ryan.m.boivin" target="_blank" rel="noopener">Facebook</a>
         <a href="https://instagram.com/ryanmichaelboivin" target="_blank" rel="noopener">Instagram</a>
         <a href="https://linkedin.com/in/ryanboivin" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://x.com/RyanBoivin" target="_blank" rel="noopener">X</a>
         <a href="https://youtube.com/@Ryan-Boivin" target="_blank" rel="noopener">YouTube</a>
       </div>
-
       <p>© 2026 Ryan Boivin. All rights reserved.</p>
-
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="index.html#research">Research</a>
@@ -329,30 +323,18 @@ Document:
   </footer>
 
   <script>
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".nav-links");
-
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navigation.classList.toggle("is-open");
-
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation" : "Open navigation"
-      );
-
-      menuToggle.innerHTML = isOpen
-        ? '<i class="fa fa-times" aria-hidden="true"></i>'
-        : '<i class="fa fa-bars" aria-hidden="true"></i>';
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '×' : '☰';
     });
-
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navigation.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
-        menuToggle.innerHTML =
-          '<i class="fa fa-bars" aria-hidden="true"></i>';
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
       });
     });
   </script>
