@@ -8,11 +8,10 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://ryanboivin.ca",
+      "@id": "https://ryanboivin.ca/#person",
       "name": "Ryan Boivin",
       "alternateName": "Ryan Michael Boivin",
-      "url": "https://ryanboivin.ca",
-      "image": "https://ryanboivin.ca",
+      "url": "https://ryanboivin.ca/",
       "jobTitle": [
         "Digital Consultant",
         "Systems Analyst",
@@ -20,63 +19,87 @@
         "Visual Artist"
       ],
       "description": "Saskatoon-based digital consultant, systems analyst, independent economic and policy researcher, and acrylic painter.",
-      "disambiguatingDescription": "Canadian digital operations consultant, web developer, economic policy researcher, and acrylic painter based in Saskatoon, Saskatchewan (distinct from the U.S. cinematographer and B.C. lacrosse organizer of the same name).",
+      "disambiguatingDescription": "Canadian digital operations consultant, web developer, economic policy researcher, and acrylic painter based in Saskatoon, Saskatchewan, distinct from other individuals of the same name.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Saskatoon",
-        "addressRegion": "SK",
+        "addressRegion": "Saskatchewan",
         "addressCountry": "CA"
       },
       "alumniOf": {
         "@type": "CollegeOrUniversity",
-        "name": "University of Toronto"
+        "name": "University of Toronto",
+        "sameAs": "https://www.utoronto.ca/"
+      },
+      "founder": {
+        "@id": "https://ryanboivin.ca/#organization"
       },
       "knowsAbout": [
         "Digital Operations",
+        "Digital Strategy",
         "Web Development",
+        "HTML and CSS",
+        "Technical SEO",
         "AI-Assisted Workflows",
+        "API Integration",
         "Systems Analysis",
         "Prompt Engineering",
+        "Business Development",
+        "B2B SaaS",
+        "Web Analytics",
         "Canadian Economic Policy",
         "Institutional Decision-Making",
+        "Independent Research",
         "Acrylic Painting"
       ],
       "sameAs": [
-        "https://linkedin.com",
         "https://www.facebook.com/ryan.m.boivin",
-        "https://www.linkedin.com/in/ryanboivin",
+        "https://www.linkedin.com/in/ryanboivin/",
         "https://www.instagram.com/ryanmichaelboivin",
         "https://x.com/RyanBoivin",
         "https://www.youtube.com/@Ryan-Boivin"
       ]
     },
     {
-      "@type": "WebSite",
-      "@id": "https://ryanboivin.ca",
-      "url": "https://ryanboivin.ca",
+      "@type": "Organization",
+      "@id": "https://ryanboivin.ca/#organization",
       "name": "Ryan Boivin Digital",
-      "publisher": {
-        "@id": "https://ryanboivin.ca"
+      "url": "https://ryanboivin.ca/",
+      "founder": {
+        "@id": "https://ryanboivin.ca/#person"
       }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ryanboivin.ca/#website",
+      "url": "https://ryanboivin.ca/",
+      "name": "Ryan Boivin Digital",
+      "alternateName": "Ryan Michael Boivin — Portfolio & Digital Strategy",
+      "description": "Professional portfolio and digital platform covering technology, digital operations, systems development, independent research, economic policy and creative work.",
+      "publisher": {
+        "@id": "https://ryanboivin.ca/#organization"
+      },
+      "inLanguage": "en-CA"
     },
     {
       "@type": "ProfilePage",
-      "@id": "https://ryanboivin.ca",
-      "url": "https://ryanboivin.ca",
+      "@id": "https://ryanboivin.ca/#profilepage",
+      "url": "https://ryanboivin.ca/",
       "name": "Ryan Boivin Digital | Technology, Systems & Research",
-      "mainEntity": {
-        "@id": "https://ryanboivin.ca"
+      "isPartOf": {
+        "@id": "https://ryanboivin.ca/#website"
       },
-      "about": {
-        "@id": "https://ryanboivin.ca"
-      }
+      "mainEntity": {
+        "@id": "https://ryanboivin.ca/#person"
+      },
+      "inLanguage": "en-CA"
     },
     {
       "@type": "Report",
-      "@id": "https://ryanboivin.ca",
+      "@id": "https://ryanboivin.ca/#report-2026-economic-outlook",
       "name": "2026 Canadian Economic Outlook: Restoring Per-Capita Growth",
       "author": {
-        "@id": "https://ryanboivin.ca"
+        "@id": "https://ryanboivin.ca/#person"
       },
       "datePublished": "2026",
       "description": "An analytical report examining a plan to restore Canadian per-capita growth through policy change, productive investment, and strategic household debt reform."
@@ -1197,101 +1220,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 
-<!-- STRUCTURED DATA: PERSON, ORGANIZATION & WEBSITE -->
 
-<script type="application/ld+json">
-
-{
-  "@context": "https://schema.org",
-  "@graph": [
-
-    {
-      "@type": "Person",
-      "@id": "https://ryanboivin.ca/#person",
-      "name": "Ryan Michael Boivin",
-      "alternateName": "Ryan Boivin",
-      "url": "https://ryanboivin.ca/",
-
-      "jobTitle": [
-        "Digital Strategist",
-        "Technical Creative",
-        "Web Developer",
-        "B2B Growth & Business Development Professional"
-      ],
-
-      "description": "Saskatoon-based digital strategist and technical creative with experience spanning B2B SaaS, digital marketing, business development, web development, technical SEO, analytics, and digital operations. Combines strategic thinking with hands-on technical execution to build digital experiences, improve business processes, and support organizational growth.",
-
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Saskatoon",
-        "addressRegion": "Saskatchewan",
-        "addressCountry": "CA"
-      },
-
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Toronto",
-        "sameAs": "https://www.utoronto.ca/"
-      },
-
-      "worksFor": {
-        "@id": "https://ryanboivin.ca/#organization"
-      },
-
-      "knowsAbout": [
-        "Digital Strategy",
-        "B2B SaaS",
-        "Digital Marketing",
-        "Business Development",
-        "UX/UI Design",
-        "Front-End Web Development",
-        "HTML and CSS",
-        "Technical SEO",
-        "Search Engine Optimization",
-        "Conversion Rate Optimization",
-        "Content Strategy",
-        "Web Analytics",
-        "Client Operations",
-        "Digital Operations",
-        "AI-Assisted Workflows"
-      ],
-
-      "sameAs": [
-        "https://www.linkedin.com/in/ryanboivin/"
-      ]
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://ryanboivin.ca/#organization",
-      "name": "Ryan Boivin Digital",
-      "url": "https://ryanboivin.ca/",
-
-      "founder": {
-        "@id": "https://ryanboivin.ca/#person"
-      }
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://ryanboivin.ca/#website",
-      "url": "https://ryanboivin.ca/",
-      "name": "Ryan Boivin Digital",
-      "alternateName": "Ryan Michael Boivin — Portfolio & Digital Strategy",
-
-      "description": "Professional portfolio and digital strategy platform covering technology, business, economics, digital marketing, and analytical research.",
-
-      "publisher": {
-        "@id": "https://ryanboivin.ca/#organization"
-      },
-
-      "inLanguage": "en-CA"
-    }
-
-  ]
-}
-
-</script>
 
 </body>
 </html>
